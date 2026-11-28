@@ -5,7 +5,15 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 07:50:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:03:56 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google Ads rules out targeting by interest in its four banned categories</title>
+      <link>https://ppc.land/google-ads-rules-out-targeting-by-interest-in-its-four-banned-categories/</link>
+      <guid isPermaLink="false">2bae1765cb492878</guid>
+      <pubDate>Sat, 28 Nov 2026 14:23:46 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Counterfeits, drugs, weapons, hacking tools and hate content cannot define who sees an ad. Posted November 11 with no start date: what changes for advertisers? Google on November 11, 2026 updated its Personalized Advertising Policy to state that advertisers may not target people based on an interest in categories that…</p><p>Source: <a href="https://ppc.land/google-ads-rules-out-targeting-by-interest-in-its-four-banned-categories/">PPC Land</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google Ads Search Insights Tool</title>
       <link>https://www.seroundtable.com/google-ads-search-insights-42626.html</link>
@@ -397,14 +405,6 @@
       <pubDate>Fri, 13 Nov 2026 12:31:00 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google has dropped the &quot;experimental&quot; label from the Deal Ends annotation for Google Merchant Center Product Listing Ads. Google has also said this feature is no longer available in India; previously, it was. Google has updated the deals annotation help document in Merchant Center to: (1) Remove the words…</p><p>Source: <a href="https://www.seroundtable.com/google-merchant-center-deal-ends-annotation-removes-experimental-42522.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads Updates Conversion Lift Set Up Documentation</title>
-      <link>https://www.seroundtable.com/google-ads-conversion-lift-set-up-doc-update-42530.html</link>
-      <guid isPermaLink="false">1a93ae690d673880</guid>
-      <pubDate>Fri, 13 Nov 2026 12:21:00 GMT</pubDate>
-      <category>Reporting or measurement</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Reporting or measurement · Impact: Low</p><p>Google Ads updated its Conversion Lift help documentation primarily to provide more detailed technical requirements and troubleshooting guidance for advertisers setting up incrementality studies. There are a lot of changes to the document but here are the big ones. The Set up Conversion Lift based on users…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-conversion-lift-set-up-doc-update-42530.html">Search Engine Roundtable</a></p>]]></description>
     </item>
   </channel>
 </rss>

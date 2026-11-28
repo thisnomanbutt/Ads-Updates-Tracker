@@ -1,8 +1,31 @@
 {
-  "updatedAt": "2026-11-28T07:50:23.985Z",
+  "updatedAt": "2026-11-28T20:03:56.795Z",
   "model": null,
-  "count": 345,
+  "count": 346,
   "items": [
+    {
+      "id": "2bae1765cb492878",
+      "title": "Google Ads rules out targeting by interest in its four banned categories",
+      "link": "https://ppc.land/google-ads-rules-out-targeting-by-interest-in-its-four-banned-categories/",
+      "published": "2026-11-28T14:23:46.000Z",
+      "fetchedAt": "2026-11-28T20:03:56.795Z",
+      "sourceId": "ppc-land",
+      "sourceName": "PPC Land",
+      "sourceType": "press",
+      "platform": "Google Ads",
+      "category": "Feature update",
+      "impact": "Low",
+      "headline": "Google Ads rules out targeting by interest in its four banned categories",
+      "summary": "Counterfeits, drugs, weapons, hacking tools and hate content cannot define who sees an ad. Posted November 11 with no start date: what changes for advertisers? Google on November 11, 2026 updated its Personalized Advertising Policy to state that advertisers may not target people based on an interest in categories that…",
+      "excerpt": "Counterfeits, drugs, weapons, hacking tools and hate content cannot define who sees an ad. Posted November 11 with no start date: what changes for advertisers? Google on November 11, 2026 updated its Personalized Advertising Policy to state that advertisers may not target people based on an interest in categories that are already prohibited on its ad network. The notice, titled \"Update to the Personalized Advertising Policy (November 2026)\" and published in the Advertising Policies Help Center, runs to a single sentence. It gives no effective date and no enforcement timetable. Google has written down that advertisers cannot aim their ads at people because those people are interested in things Google already refuses to advertise, such as counterfeit goods, recreational drugs, weapons, hacking tools or hate content. This matters to anyone who builds audiences in Google Ads, because the rule is about who sees an ad, not what the ad sells: a perfectly legal product can still break it if the audience behind it is defined by interest in a banned category. Google calls the change a clarification and has not given a start date, examples or a new penalty, so the review, disapproval and…",
+      "whatChanged": "",
+      "whyItMatters": "",
+      "action": "",
+      "products": [],
+      "effectiveDate": "",
+      "followUp": false,
+      "aiSummary": false
+    },
     {
       "id": "f413e2e448f9f3bd",
       "title": "Google Ads Search Insights Tool",

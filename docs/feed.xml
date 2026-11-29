@@ -5,7 +5,47 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:03:56 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:28:53 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google drops fixed ad limits from AdSense search rules in January</title>
+      <link>https://ppc.land/google-drops-fixed-ad-limits-from-adsense-search-rules-in-january/</link>
+      <guid isPermaLink="false">9fbcaa42bfea5f68</guid>
+      <pubDate>Sat, 28 Nov 2026 20:52:39 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Caps of three ad units per desktop page and eight side ads vanish for site-search publishers. New bans on repeat ads and interstitials start January 17, 2027. Google will merge its two rulebooks for search ads on publisher websites into a single policy on January 17, 2027, according to an entry in the AdSense policy…</p><p>Source: <a href="https://ppc.land/google-drops-fixed-ad-limits-from-adsense-search-rules-in-january/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google now subtracts its fee from Direct Pay bids before they compete</title>
+      <link>https://ppc.land/google-now-subtracts-its-fee-from-direct-pay-bids-before-they-compete/</link>
+      <guid isPermaLink="false">daa42a70c8c21224</guid>
+      <pubDate>Sat, 28 Nov 2026 20:26:19 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Ad Manager 360 publishers paid directly by any of 18 listed exchanges got the switch on Nov 10, nine days late. Reports will show gross bids until early 2027. Google has changed how its ad server values bids from Open Bidding Direct Pay, the Google Ad Manager setup in which an outside ad exchange pays a publisher…</p><p>Source: <a href="https://ppc.land/google-now-subtracts-its-fee-from-direct-pay-bids-before-they-compete/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google&amp;#x27;s Ads API turns on headline overlays for new Demand Gen videos</title>
+      <link>https://ppc.land/googles-ads-api-turns-on-headline-overlays-for-new-demand-gen-videos/</link>
+      <guid isPermaLink="false">f900c3e79c132240</guid>
+      <pubDate>Sat, 28 Nov 2026 20:22:32 GMT</pubDate>
+      <category>API or developer</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · API or developer · Impact: Low</p><p>Ads built in older API versions stay opted out, splitting defaults by version. Spend caps for Display and partner sites came too. Which accounts can use them? Google has set new Demand Gen video ads created through version 26 of its Ads API to carry the advertiser's own headline text laid over the video, unless the…</p><p>Source: <a href="https://ppc.land/googles-ads-api-turns-on-headline-overlays-for-new-demand-gen-videos/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google&amp;#x27;s iPhone ad code gets no new CocoaPods versions after December 2</title>
+      <link>https://ppc.land/googles-iphone-ad-code-gets-no-new-cocoapods-versions-after-december-2/</link>
+      <guid isPermaLink="false">93fa3d4907715943</guid>
+      <pubDate>Sat, 28 Nov 2026 20:21:08 GMT</pubDate>
+      <category>New feature</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · New feature · Impact: Low</p><p>AdMob and Ad Manager apps on CocoaPods keep existing versions but get no new fixes. Swift Package Manager is the path, and Xcode 27 builds already need a patch. Google will stop publishing new versions of its iOS advertising toolkit and its mediation adapters to CocoaPods when the CocoaPods Specs repository becomes…</p><p>Source: <a href="https://ppc.land/googles-iphone-ad-code-gets-no-new-cocoapods-versions-after-december-2/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ad Manager drops ads that never load from counts on February 17</title>
+      <link>https://ppc.land/google-ad-manager-drops-ads-that-never-load-from-counts-on-february-17/</link>
+      <guid isPermaLink="false">a3ddc39ee070ff80</guid>
+      <pubDate>Sat, 28 Nov 2026 20:13:29 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Publishers got three new report metrics on November 2 to size the drop on web, mobile web and CTV banners. Google has not put a figure on the expected loss. Google Ad Manager will stop counting a web banner ad as an impression the moment it starts to download, and will wait instead until the ad has loaded and begun to…</p><p>Source: <a href="https://ppc.land/google-ad-manager-drops-ads-that-never-load-from-counts-on-february-17/">PPC Land</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google Ads rules out targeting by interest in its four banned categories</title>
       <link>https://ppc.land/google-ads-rules-out-targeting-by-interest-in-its-four-banned-categories/</link>
@@ -365,46 +405,6 @@
       <pubDate>Sat, 14 Nov 2026 20:03:32 GMT</pubDate>
       <category>API or developer</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · API or developer · Impact: Low</p><p>Four YouTube line item types qualify, yet agencies still build line items and ad groups by SDF or by hand. What else stays outside the API during the v5 beta? Google on November 12, 2026 added the ability to create, update and delete responsive YouTube ads to version 5 of the Display &amp; Video 360 API, according to a…</p><p>Source: <a href="https://ppc.land/googles-dv360-api-v5-can-now-create-responsive-youtube-ads/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Lunio cuts Google brand bids when no rival is in the auction</title>
-      <link>https://ppc.land/lunio-cuts-google-brand-bids-when-no-rival-is-in-the-auction/</link>
-      <guid isPermaLink="false">ee43b8a75355a9e3</guid>
-      <pubDate>Sat, 14 Nov 2026 19:55:09 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Revvim-powered tool moves uncontested Google Search and Shopping brand clicks to a low-bid campaign within the hour. What share of the savings does Lunio keep? Lunio, a company best known for filtering invalid clicks out of paid media campaigns, on November 12, 2026 announced a partnership with Revvim and the launch of…</p><p>Source: <a href="https://ppc.land/lunio-cuts-google-brand-bids-when-no-rival-is-in-the-auction/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google&amp;#x27;s DV360 to let YouTube creators link videos to advertisers by code</title>
-      <link>https://ppc.land/googles-dv360-to-let-youtube-creators-link-videos-to-advertisers-by-code/</link>
-      <guid isPermaLink="false">28b7e1cef5b3ed28</guid>
-      <pubDate>Sat, 14 Nov 2026 19:40:37 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Creator-made links will skip channel searches and approval steps for DV360 advertisers boosting YouTube videos. No launch date yet - and who can undo a link? Google said on November 13, 2026 that Display &amp; Video 360, its enterprise platform for buying programmatic and YouTube advertising, &quot;will soon support shared…</p><p>Source: <a href="https://ppc.land/googles-dv360-to-let-youtube-creators-link-videos-to-advertisers-by-code/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Search News Buzz Video Recap: Google November Core Update Is Here, ChatGPT Business Hub Gives Us Clicks, Yahoo Pivot Search &amp; Google Ads Invalid Traffic</title>
-      <link>https://www.seroundtable.com/video-11-13-2026-42523.html</link>
-      <guid isPermaLink="false">dc072447ac545f55</guid>
-      <pubDate>Fri, 13 Nov 2026 13:01:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google has begun the rollout of the November 2026 core update. Google also had search ranking volatility on November 8th and 9th. Google released a major update to Google Search with Gemini 4 Hydrogen days after Gemini 4 Carbon came out. And to top all of that off, Google Search Console had a logging error for its…</p><p>Source: <a href="https://www.seroundtable.com/video-11-13-2026-42523.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Merchant Center Promotions Titles Now Disallows Redemption Dates</title>
-      <link>https://www.seroundtable.com/google-merchant-center-promotions-titles-date-42488.html</link>
-      <guid isPermaLink="false">9ad243b2a04aa901</guid>
-      <pubDate>Fri, 13 Nov 2026 12:41:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google has updated the editorial requirements for Merchant Center titles saying you can no longer &quot;include dates in any format&quot; within the title of the listing in the redemption section. Previously, the document allowed some date formats, I believe. The document that has this change is over here , it says: Promotion…</p><p>Source: <a href="https://www.seroundtable.com/google-merchant-center-promotions-titles-date-42488.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Merchant Center Deal Ends Annotation No Longer Experimental</title>
-      <link>https://www.seroundtable.com/google-merchant-center-deal-ends-annotation-removes-experimental-42522.html</link>
-      <guid isPermaLink="false">9fbeb592feb13ad8</guid>
-      <pubDate>Fri, 13 Nov 2026 12:31:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google has dropped the &quot;experimental&quot; label from the Deal Ends annotation for Google Merchant Center Product Listing Ads. Google has also said this feature is no longer available in India; previously, it was. Google has updated the deals annotation help document in Merchant Center to: (1) Remove the words…</p><p>Source: <a href="https://www.seroundtable.com/google-merchant-center-deal-ends-annotation-removes-experimental-42522.html">Search Engine Roundtable</a></p>]]></description>
     </item>
   </channel>
 </rss>

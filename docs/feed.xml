@@ -5,7 +5,63 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:05:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:32:36 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google Ad Manager reports will show the empty seconds in video ad breaks</title>
+      <link>https://ppc.land/google-ad-manager-reports-will-show-the-empty-seconds-in-video-ad-breaks/</link>
+      <guid isPermaLink="false">a29452456485ae43</guid>
+      <pubDate>Tue, 01 Dec 2026 20:28:41 GMT</pubDate>
+      <category>Reporting or measurement</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Reporting or measurement · Impact: Low</p><p>December 2026 reports add requested, served and unfilled pod duration for instream optimized pods. Metric names and an exact launch day are still unpublished. Google Ad Manager will begin reporting on video ad breaks by the second rather than only by the slot. According to Google's Ad Manager release notes dated…</p><p>Source: <a href="https://ppc.land/google-ad-manager-reports-will-show-the-empty-seconds-in-video-ad-breaks/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ad Manager cuts forecasts after February 17 to avoid overbooking</title>
+      <link>https://ppc.land/google-ad-manager-cuts-forecasts-after-february-17-to-avoid-overbooking/</link>
+      <guid isPermaLink="false">d53fab22fe1a26d6</guid>
+      <pubDate>Tue, 01 Dec 2026 20:27:18 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>From December 3, publishers&amp;#x27; forecasts for dates after the switch shrink by each slice&amp;#x27;s BTR-to-COD ratio. How will campaigns already booked into 2027 fare? Google Ad Manager will start shrinking its inventory forecasts for any date on or after February 17, 2027, the day the platform stops counting a web…</p><p>Source: <a href="https://ppc.land/google-ad-manager-cuts-forecasts-after-february-17-to-avoid-overbooking/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ad Manager lets publishers send the IP addresses browsers hide</title>
+      <link>https://ppc.land/google-ad-manager-lets-publishers-send-the-ip-addresses-browsers-hide/</link>
+      <guid isPermaLink="false">881457faa2328fcc</guid>
+      <pubDate>Tue, 01 Dec 2026 20:25:45 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Open beta covers GPT web inventory through a CDN path or an HPKE-encrypted payload. Google bans spoofing, yet its pages are silent on consent and on bidders. Google Ad Manager has opened a beta that lets publishers give Google the real IP addresses of their visitors when browsers or privacy proxies hide those addresses…</p><p>Source: <a href="https://ppc.land/google-ad-manager-lets-publishers-send-the-ip-addresses-browsers-hide/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Same rules, fewer words: Google trims its YouTube and Discover ad policy</title>
+      <link>https://ppc.land/same-rules-fewer-words-google-trims-its-youtube-and-discover-ad-policy/</link>
+      <guid isPermaLink="false">bc5f48aeaca5ff81</guid>
+      <pubDate>Tue, 01 Dec 2026 20:09:07 GMT</pubDate>
+      <category>Policy or compliance</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Policy or compliance · Impact: Low</p><p>YouTube and Discover Feed ads stay under the Editorial policy and its 7-day warning before suspension. Only the quality checks wording disappears in December. Google today said it will delete the wording on editorial quality checks from the policy page that governs ads on YouTube and in the Discover feed, according to…</p><p>Source: <a href="https://ppc.land/same-rules-fewer-words-google-trims-its-youtube-and-discover-ad-policy/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Meta Ads] Don’t Assume Intent From a Meta Ads Action</title>
+      <link>https://www.jonloomer.com/assume-intent-meta-ads/</link>
+      <guid isPermaLink="false">5c2d17b90c5725bf</guid>
+      <pubDate>Tue, 01 Dec 2026 14:30:57 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>One of the most common mistakes Meta advertisers make is they assume intent from an action. They think that a click means effective ad copy, a ThruPlay means interest in a video, or even a form completion means desire for a quote. It can mean these things. But it often doesn’t. If you’ve followed me long enough, you…</p><p>Source: <a href="https://www.jonloomer.com/assume-intent-meta-ads/">Jon Loomer Digital</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] New Google Ads Featured Actions</title>
+      <link>https://www.seroundtable.com/google-ads-featured-actions-42655.html</link>
+      <guid isPermaLink="false">6fa9d7c0e343dc28</guid>
+      <pubDate>Tue, 01 Dec 2026 12:27:00 GMT</pubDate>
+      <category>New feature</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · New feature · Impact: Low</p><p>Google Ads published a new help document on something they call &quot; featured actions .&quot; It says, &quot;Featured actions show a communication bar on your website when visitors arrive from your search ad.&quot; Featured actions in Google Ads display a communication banner at the top of your website when visitors arrive from a Search…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-featured-actions-42655.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads Documents Agency &amp; Third-Party Partner Verification Requirement</title>
+      <link>https://www.seroundtable.com/google-ads-agency-and-third-party-partner-verification-requirement-42652.html</link>
+      <guid isPermaLink="false">873de25fb84ae35b</guid>
+      <pubDate>Tue, 01 Dec 2026 12:21:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google Ads posted a new document named Agency and Third-party partner verification requirement . This document explains how and why Google reviews and verifies that participating partners are agencies or third-party partners that manage Google Ads accounts for their customers. Google requires businesses in the Google…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-agency-and-third-party-partner-verification-requirement-42652.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] What this year’s Black Friday trends say about how people shop</title>
       <link>https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/</link>
@@ -349,62 +405,6 @@
       <pubDate>Thu, 19 Nov 2026 07:53:08 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Cookies on devices in Colombia count as local data collection, judges held, binding a US firm with no office there. What must Google now prove to regulators? A Colombian administrative court has rejected every claim Google LLC brought against the country's data protection authority, ruling on November 5, 2026 that a US…</p><p>Source: <a href="https://ppc.land/google-loses-bid-to-overturn-colombias-under-18-data-consent-orders/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Win the holiday shopping season with November’s Demand Gen Drop.</title>
-      <link>https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/</link>
-      <guid isPermaLink="false">beafe2d1087dd249</guid>
-      <pubDate>Wed, 18 Nov 2026 17:00:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Medium</p><p>Demand Gen helps your brand find and convert high-value shoppers on YouTube. Transform your holiday campaigns into an interactive storefront with these Demand Gen solutions: Visit the Demand Gen Drops Hub to learn more about the latest product updates.</p><p>Source: <a href="https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/">Google Ads &amp; Commerce Blog</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Drive your best ROI reaching new holiday shoppers with November’s Google Marketing Platform Drop.</title>
-      <link>https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-november/</link>
-      <guid isPermaLink="false">8042c37a6aec5221</guid>
-      <pubDate>Wed, 18 Nov 2026 14:00:00 GMT</pubDate>
-      <category>New feature</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · New feature · Impact: Medium</p><p>Google Marketing Platform Drive your best ROI reaching new holiday shoppers with November’s Google Marketing Platform Drop. Marta Martinez Managing Director, Google Marketing Platform Nov 18, 2026 Drive your best omnichannel ROI this holiday shopping season with the latest Google Marketing Platform Drop. Here’s what’s…</p><p>Source: <a href="https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-november/">Google Marketing Platform Blog</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads Releases Several AI Max For Search For Travel Campaigns Help Docs</title>
-      <link>https://www.seroundtable.com/google-ads-ai-max-for-search-for-travel-campaigns-docs-42564.html</link>
-      <guid isPermaLink="false">10126df2ceaa52c4</guid>
-      <pubDate>Wed, 18 Nov 2026 12:51:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google has released several new Google Ads help documents on the topic of AI Max for Search for Travel campaigns. This comes as Google begins to migrate Travel campaigns to the new Search campaigns for Travel in Google Ads. There is a new landing page for these documents, but here is each one: About AI Max for Search…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-ai-max-for-search-for-travel-campaigns-docs-42564.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads New Commercial Exemptions To US Election Advertising Policy</title>
-      <link>https://www.seroundtable.com/google-ads-commercial-exemptions-us-elections-42547.html</link>
-      <guid isPermaLink="false">4be18a0f8a68fe13</guid>
-      <pubDate>Wed, 18 Nov 2026 12:41:00 GMT</pubDate>
-      <category>Policy or compliance</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Policy or compliance · Impact: Low</p><p>Google Ads has added a new exemption to its political content policy for &quot;Commercial exceptions to US Election Ads.&quot; This essentially exempts ads that feature candidates solely for government programs or commercial products, without political references, from US Election Ads verification. It explicitly exempts certain…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-commercial-exemptions-us-elections-42547.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads PMax Setup Now With Channel Prioritization &amp; Promo Mode</title>
-      <link>https://www.seroundtable.com/google-ads-pmax-setup-update-42561.html</link>
-      <guid isPermaLink="false">c07539a12f98642e</guid>
-      <pubDate>Wed, 18 Nov 2026 12:21:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google Ads has added two features to the Performance Max campaign set up screen for Channel Prioritization and Promo Mode. While Channel Prioritization and Promo Mode are not new, it is reportedly new within this campaign set up screen. Thomas Eccel spotted this and wrote on LinkedIn , &quot;PMax News! Two new settings now…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-pmax-setup-update-42561.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Meta Ads] Meta Ads Promotions and Email Sign-up Offers: What They Do and How to Turn Them Off</title>
-      <link>https://www.jonloomer.com/meta-ads-promotions-email-sign-up-offers/</link>
-      <guid isPermaLink="false">d3e76419d03ab4d5</guid>
-      <pubDate>Tue, 17 Nov 2026 23:49:51 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>Meta may highlight a promo code on your ads that you never planned to offer. It could be a code you created months ago, one Meta found in your ad copy, or one it crawled from your website. You may see this during ad creation in a section called “Highlight your promotions” (I’m seeing it above Advantage+ creative…</p><p>Source: <a href="https://www.jonloomer.com/meta-ads-promotions-email-sign-up-offers/">Jon Loomer Digital</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google adds Oklahoma and Alabama to its ad privacy tools, now 24 states</title>
-      <link>https://ppc.land/google-adds-oklahoma-and-alabama-to-its-ad-privacy-tools-now-24-states/</link>
-      <guid isPermaLink="false">033bec3fdd169292</guid>
-      <pubDate>Tue, 17 Nov 2026 21:40:52 GMT</pubDate>
-      <category>Policy or compliance</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Policy or compliance · Impact: Low</p><p>Alabama&amp;#x27;s law starts May 1, 2027, 120 days after Google&amp;#x27;s date, while Ad Manager reads just five state GPP sections. Which states get browser opt-outs next? Google has named Oklahoma, Louisiana, Alabama and Vermont as the next four US states whose privacy laws its advertising products will account for. A…</p><p>Source: <a href="https://ppc.land/google-adds-oklahoma-and-alabama-to-its-ad-privacy-tools-now-24-states/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

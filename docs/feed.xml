@@ -5,7 +5,31 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 02:32:36 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:23:17 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google Ads gets European visitor IP addresses from Analytics in 2027</title>
+      <link>https://ppc.land/google-ads-gets-european-visitor-ip-addresses-from-analytics-in-2027/</link>
+      <guid isPermaLink="false">2a30b812d2ac46aa</guid>
+      <pubDate>Thu, 03 Dec 2026 07:15:45 GMT</pubDate>
+      <category>Reporting or measurement</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Reporting or measurement · Impact: Low</p><p>Linked Analytics properties will pass encrypted IPs of EEA, UK and Swiss visitors to Google Ads. Consent stays with site owners, so what must banners now say? On December 2, 2026, Google Analytics told account holders that IP addresses collected by its tag and by the Firebase SDK will start flowing to linked Google Ads…</p><p>Source: <a href="https://ppc.land/google-ads-gets-european-visitor-ip-addresses-from-analytics-in-2027/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] 6 tips to stay safe online and spot modern advertising scams</title>
+      <link>https://blog.google/products/ads-commerce/how-to-spot-scam-ads/</link>
+      <guid isPermaLink="false">83580654b30a1905</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Medium</p><p>From spotting deepfakes to upgrading your security with passkeys, here are six simple ways to outsmart bad actors this holiday season — and all year long. Your browser does not support the audio element. We’re sharing six tips to help you spot deceptive ads and protect your personal information during the holiday…</p><p>Source: <a href="https://blog.google/products/ads-commerce/how-to-spot-scam-ads/">Google Ads &amp; Commerce Blog</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads AI Disclosure Label: Ad Created Or Edited With AI</title>
+      <link>https://www.seroundtable.com/google-ai-disclosure-ad-label-42656.html</link>
+      <guid isPermaLink="false">55d1e87b282992fd</guid>
+      <pubDate>Wed, 02 Dec 2026 12:31:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>We know Google Ads labels some ads with AI labels , such as made with AI or edited with AI in some regions . Here is a new label format that says &quot;AI Disclosure: Ad created or edited with AI.&quot; This new format for AI labels on Google Ads was spotted by Govind Singh who posted this screenshot on X : Google's help…</p><p>Source: <a href="https://www.seroundtable.com/google-ai-disclosure-ad-label-42656.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google Ad Manager reports will show the empty seconds in video ad breaks</title>
       <link>https://ppc.land/google-ad-manager-reports-will-show-the-empty-seconds-in-video-ad-breaks/</link>
@@ -381,30 +405,6 @@
       <pubDate>Thu, 19 Nov 2026 21:28:55 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Ultra subscribers now share YouTube Premium Family, a $26.99 plan, with their household; AI Pro keeps Lite. What does it mean for YouTube&amp;#x27;s ad-served reach? Google on November 18, 2026 upgraded the YouTube benefit bundled into Google AI Ultra, its most expensive consumer AI subscription, from YouTube Premium…</p><p>Source: <a href="https://ppc.land/googles-99-99-ai-plan-now-spares-up-to-five-more-people-youtube-ads/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Build strategic A/B tests to grow your ad performance.</title>
-      <link>https://blog.google/products/ads-commerce/ads-decoded-ab-testing/</link>
-      <guid isPermaLink="false">307526a591b2315d</guid>
-      <pubDate>Thu, 19 Nov 2026 17:00:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Medium</p><p>In an era of rapid AI innovation, experimentation can serve as a strategic compass. In the latest episode of Ads Decoded, Ads Product Liaison Ginny Marvin sits down with product leads Sagar Shah and Al Nevarez to explore how A/B testing validates AI Max features, budget shifts, and Smart Bidding strategies. Explore the…</p><p>Source: <a href="https://blog.google/products/ads-commerce/ads-decoded-ab-testing/">Google Ads &amp; Commerce Blog</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Both] InMobi lets seven AI agents run small firms&amp;#x27; Google, Meta and ChatGPT ads</title>
-      <link>https://ppc.land/inmobi-lets-seven-ai-agents-run-small-firms-google-meta-and-chatgpt-ads/</link>
-      <guid isPermaLink="false">fed143f40e9b938e</guid>
-      <pubDate>Thu, 19 Nov 2026 09:15:53 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Both</strong> · Feature update · Impact: Low</p><p>Just 4% of 800 US small advertisers and agencies can launch a campaign the same day, per InMobi&amp;#x27;s survey. Who checks the True ROAS figure the new tool reports? On November 18, 2026, InMobi launched InMobi Accelerate, a platform that uses seven AI agents to plan, build, launch and measure advertising campaigns for…</p><p>Source: <a href="https://ppc.land/inmobi-lets-seven-ai-agents-run-small-firms-google-meta-and-chatgpt-ads/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google loses bid to overturn Colombia&amp;#x27;s under-18 data consent orders</title>
-      <link>https://ppc.land/google-loses-bid-to-overturn-colombias-under-18-data-consent-orders/</link>
-      <guid isPermaLink="false">d35dc4ff3e8e1deb</guid>
-      <pubDate>Thu, 19 Nov 2026 07:53:08 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Cookies on devices in Colombia count as local data collection, judges held, binding a US firm with no office there. What must Google now prove to regulators? A Colombian administrative court has rejected every claim Google LLC brought against the country's data protection authority, ruling on November 5, 2026 that a US…</p><p>Source: <a href="https://ppc.land/google-loses-bid-to-overturn-colombias-under-18-data-consent-orders/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,23 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:56:45 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:52:01 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google Ads Exact &amp; Phrase Match Are Eligible For AI Overviews &amp; AI Mode</title>
+      <link>https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html</link>
+      <guid isPermaLink="false">4e565156ff48e6d0</guid>
+      <pubDate>Fri, 04 Dec 2026 12:51:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>When Google expanded ads within AI Mode to more countries on October 28, 2026, Google also updated its help document on ads in AI-powered experiences in Google Search to say &quot;Exact and phrase match keywords on Search are eligible when a user's query expresses direct commercial intent.&quot; Google also added the ads can…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Merchant Center Can Generate Your Shipping Policy Using AI</title>
+      <link>https://www.seroundtable.com/google-merchant-center-generate-your-shipping-policy-42669.html</link>
+      <guid isPermaLink="false">02268bcf840b4fed</guid>
+      <pubDate>Fri, 04 Dec 2026 12:41:00 GMT</pubDate>
+      <category>Policy or compliance</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Policy or compliance · Impact: Low</p><p>Google added a new feature to Google Merchant Center that lets you generate your shipping policy. This seems to use AI to generate your shipping policy by asking you a few questions, and it already understands your website and your products. This update was spotted by Menachem Ani who posted this on X and said, &quot;New in…</p><p>Source: <a href="https://www.seroundtable.com/google-merchant-center-generate-your-shipping-policy-42669.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
     <item>
       <title>[Both] Brussels says Meta failed on scam ads as Google pulls Shopping ads from Italy</title>
       <link>https://ppc.land/brussels-says-meta-failed-on-scam-ads-as-google-pulls-shopping-ads-from-italy/</link>
@@ -389,22 +405,6 @@
       <pubDate>Sun, 22 Nov 2026 09:28:24 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Semrush and three rivals were named in one AI sentence above mobile sponsored results, with AI notes under each ad. Who controls that copy, Google has not said. Google is testing AI-generated text inside the block of paid results on mobile search, with one summary placed above the entire &quot;Sponsored Results&quot; group and a…</p><p>Source: <a href="https://ppc.land/google-ai-summary-test-says-4-search-advertisers-are-not-browser-tools/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google AI Mode ads appear as deep as the fourth follow-up question</title>
-      <link>https://ppc.land/google-ai-mode-ads-appear-as-deep-as-the-fourth-follow-up-question/</link>
-      <guid isPermaLink="false">5c9b823c9d2a8bdc</guid>
-      <pubDate>Sun, 22 Nov 2026 09:24:44 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Sponsored phone and case carousels followed two turns of one conversation on November 6. US advertisers cannot opt out, and Google gives no per-turn reporting. Ads in Google's AI Mode no longer stop at the first answer. Barry Schwartz of Search Engine Roundtable reported on November 9, 2026 that sponsored product…</p><p>Source: <a href="https://ppc.land/google-ai-mode-ads-appear-as-deep-as-the-fourth-follow-up-question/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads counts a branded search as progress in a new journey card</title>
-      <link>https://ppc.land/google-ads-counts-a-branded-search-as-progress-in-a-new-journey-card/</link>
-      <guid isPermaLink="false">da3a6b5f75f16a61</guid>
-      <pubDate>Sun, 22 Nov 2026 09:22:58 GMT</pubDate>
-      <category>New feature</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · New feature · Impact: Low</p><p>Signed-in users only, eight days late: Performance Max, Search and Shopping advertisers get a four-stage card. Which campaign moved each user goes unreported. Google has published documentation for Customer Journey Insights, a pilot reporting card on the Google Ads Overview page that sorts users into four stages, from…</p><p>Source: <a href="https://ppc.land/google-ads-counts-a-branded-search-as-progress-in-a-new-journey-card/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

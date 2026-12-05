@@ -5,7 +5,23 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:52:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:48:04 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Same clicks, fewer impressions: Google fixes its free hotel link count</title>
+      <link>https://ppc.land/same-clicks-fewer-impressions-google-fixes-its-free-hotel-link-count/</link>
+      <guid isPermaLink="false">54daf1517fe5f81f</guid>
+      <pubDate>Fri, 04 Dec 2026 21:08:01 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Hotels and booking sites face lower free booking link impression counts from December 1, 2026, as duplicates go. CTR may rise. How large is the correction? Google changed how Hotel Center counts impressions for free hotel booking links on December 1, 2026, so that a listing is no longer counted more than once when its…</p><p>Source: <a href="https://ppc.land/same-clicks-fewer-impressions-google-fixes-its-free-hotel-link-count/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google lets rival booking and shopping sites into its AI answers in Europe</title>
+      <link>https://ppc.land/google-lets-rival-booking-and-shopping-sites-into-its-ai-answers-in-europe/</link>
+      <guid isPermaLink="false">afbc0e4eb5a3225b</guid>
+      <pubDate>Fri, 04 Dec 2026 21:03:07 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Travel and comparison platforms qualify only if Search Console keeps their content in AI answers. Hotels ride along beside them. Opting out now has a price. Google today updated its Search Central documentation to say that the aggregator feature and the supplier feature, two results boxes that give booking platforms,…</p><p>Source: <a href="https://ppc.land/google-lets-rival-booking-and-shopping-sites-into-its-ai-answers-in-europe/">PPC Land</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google Ads Exact &amp; Phrase Match Are Eligible For AI Overviews &amp; AI Mode</title>
       <link>https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html</link>
@@ -389,22 +405,6 @@
       <pubDate>Sun, 22 Nov 2026 17:24:56 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Sellers get 1,000 characters per Prop 65, safety or legal notice in Google&amp;#x27;s AI checkout. One Google page calls it optional, another mandatory. Which holds? Google has added a consumer notice attribute to Merchant Center that lets merchants attach safety warnings, legal disclaimers and California Proposition 65…</p><p>Source: <a href="https://ppc.land/merchants-who-send-8-google-checkout-warnings-lose-the-first-one/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Merchant Center sales running past 30 days may miss Google&amp;#x27;s sale badge</title>
-      <link>https://ppc.land/merchant-center-sales-running-past-30-days-may-miss-googles-sale-badge/</link>
-      <guid isPermaLink="false">6054bcb4fd8b43b9</guid>
-      <pubDate>Sun, 22 Nov 2026 09:30:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Discounts must sit between 5% and 90% in all 13 listed markets, with base price history rules on top. Google wrote &quot;should&quot;, not &quot;must&quot;: how firm is the line? Google has added a 30-day limit on sale duration to the Merchant Center help page that governs when a product shows a struck-through original price and a sale…</p><p>Source: <a href="https://ppc.land/merchant-center-sales-running-past-30-days-may-miss-googles-sale-badge/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google AI summary test says 4 Search advertisers are not browser tools</title>
-      <link>https://ppc.land/google-ai-summary-test-says-4-search-advertisers-are-not-browser-tools/</link>
-      <guid isPermaLink="false">1c5096f36f3aabb7</guid>
-      <pubDate>Sun, 22 Nov 2026 09:28:24 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Semrush and three rivals were named in one AI sentence above mobile sponsored results, with AI notes under each ad. Who controls that copy, Google has not said. Google is testing AI-generated text inside the block of paid results on mobile search, with one summary placed above the entire &quot;Sponsored Results&quot; group and a…</p><p>Source: <a href="https://ppc.land/google-ai-summary-test-says-4-search-advertisers-are-not-browser-tools/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

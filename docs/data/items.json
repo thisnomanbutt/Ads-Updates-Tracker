@@ -1,8 +1,31 @@
 {
-  "updatedAt": "2026-12-05T07:48:03.951Z",
+  "updatedAt": "2026-12-05T20:30:27.598Z",
   "model": null,
-  "count": 383,
+  "count": 384,
   "items": [
+    {
+      "id": "1dbb0dbf69b0b83d",
+      "title": "Google&#x27;s off switch for website images no longer covers new PMax campaigns",
+      "link": "https://ppc.land/googles-off-switch-for-website-images-no-longer-covers-new-pmax-campaigns/",
+      "published": "2026-12-05T07:59:43.000Z",
+      "fetchedAt": "2026-12-05T20:30:27.598Z",
+      "sourceId": "ppc-land",
+      "sourceName": "PPC Land",
+      "sourceType": "press",
+      "platform": "Google Ads",
+      "category": "New feature",
+      "impact": "Low",
+      "headline": "Google&#x27;s off switch for website images no longer covers new PMax campaigns",
+      "summary": "Since December 4, only a campaign-level opt-out keeps landing page images out, yet Google&#x27;s API reference still points to the account switch. Which rule holds? Google's account-wide switch for images taken from advertisers' websites stopped governing new Performance Max campaigns on December 4, 2026, the date…",
+      "excerpt": "Since December 4, only a campaign-level opt-out keeps landing page images out, yet Google&#x27;s API reference still points to the account switch. Which rule holds? Google's account-wide switch for images taken from advertisers' websites stopped governing new Performance Max campaigns on December 4, 2026, the date Google set in a Google Ads Developer Blog post published on October 21. From that date, according to Google, every newly created campaign of that type has image extraction switched on by default, across the Google Ads API, the Google Ads interface and Google Ads Editor, even in accounts where the \"Dynamic images\" control is set to Off. A day after the start date, Google's own technical documentation tells a different story. The reference entry for the setting in version 26 of the Google Ads API, the current version, still says that image extraction \"defaults to account level Dynamic Image Extension control value\" - the rule the October post says no longer applies to new campaigns. Since December 4, 2026, new Performance Max campaigns in Google Ads can pull images from an advertiser's landing pages into ads unless each campaign carries its own opt-out, regardless of the…",
+      "whatChanged": "",
+      "whyItMatters": "",
+      "action": "",
+      "products": [],
+      "effectiveDate": "",
+      "followUp": false,
+      "aiSummary": false
+    },
     {
       "id": "54daf1517fe5f81f",
       "title": "Same clicks, fewer impressions: Google fixes its free hotel link count",

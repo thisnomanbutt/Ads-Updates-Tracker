@@ -5,7 +5,15 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:48:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:30:27 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google&amp;#x27;s off switch for website images no longer covers new PMax campaigns</title>
+      <link>https://ppc.land/googles-off-switch-for-website-images-no-longer-covers-new-pmax-campaigns/</link>
+      <guid isPermaLink="false">1dbb0dbf69b0b83d</guid>
+      <pubDate>Sat, 05 Dec 2026 07:59:43 GMT</pubDate>
+      <category>New feature</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · New feature · Impact: Low</p><p>Since December 4, only a campaign-level opt-out keeps landing page images out, yet Google&amp;#x27;s API reference still points to the account switch. Which rule holds? Google's account-wide switch for images taken from advertisers' websites stopped governing new Performance Max campaigns on December 4, 2026, the date…</p><p>Source: <a href="https://ppc.land/googles-off-switch-for-website-images-no-longer-covers-new-pmax-campaigns/">PPC Land</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Same clicks, fewer impressions: Google fixes its free hotel link count</title>
       <link>https://ppc.land/same-clicks-fewer-impressions-google-fixes-its-free-hotel-link-count/</link>
@@ -397,14 +405,6 @@
       <pubDate>Sun, 22 Nov 2026 19:30:39 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Turkey&amp;#x27;s rate halves to 2.25% as Italy rises from 2.5% and France from 2%, billed by where ads are served. What the invoice shows and what Google won&amp;#x27;t refund. Google will raise the surcharge it adds to advertising bills for ads served in France and Italy to 3% on January 1, 2027, and will cut the equivalent…</p><p>Source: <a href="https://ppc.land/google-ads-surcharges-hit-3-in-france-and-italy-from-january-2027/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Merchants who send 8 Google checkout warnings lose the first one</title>
-      <link>https://ppc.land/merchants-who-send-8-google-checkout-warnings-lose-the-first-one/</link>
-      <guid isPermaLink="false">9ad03d40325c1839</guid>
-      <pubDate>Sun, 22 Nov 2026 17:24:56 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Sellers get 1,000 characters per Prop 65, safety or legal notice in Google&amp;#x27;s AI checkout. One Google page calls it optional, another mandatory. Which holds? Google has added a consumer notice attribute to Merchant Center that lets merchants attach safety warnings, legal disclaimers and California Proposition 65…</p><p>Source: <a href="https://ppc.land/merchants-who-send-8-google-checkout-warnings-lose-the-first-one/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

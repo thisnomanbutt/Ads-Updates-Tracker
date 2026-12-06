@@ -5,7 +5,31 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:30:27 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:35:14 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] UK adults pick streaming TV over YouTube for ad attention, 32% to 20%</title>
+      <link>https://ppc.land/uk-adults-pick-streaming-tv-over-youtube-for-ad-attention-32-to-20/</link>
+      <guid isPermaLink="false">f34e59830ecee73e</guid>
+      <pubDate>Sat, 05 Dec 2026 21:57:20 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Ads on news sites make new brands seem more trustworthy than social media for 56% of 2,400 adults in six markets. How much can a video ad seller&amp;#x27;s poll prove? Streaming television is where UK viewers say they are most likely to pay attention to a video advertisement, according to a study released by ShowHeroes and…</p><p>Source: <a href="https://ppc.land/uk-adults-pick-streaming-tv-over-youtube-for-ad-attention-32-to-20/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google&amp;#x27;s Shopping crawler may ignore robots.txt on Merchant Center sites</title>
+      <link>https://ppc.land/googles-shopping-crawler-may-ignore-robots-txt-on-merchant-center-sites/</link>
+      <guid isPermaLink="false">6a42e02025afd05f</guid>
+      <pubDate>Sat, 05 Dec 2026 21:21:53 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Storebot-Google, which walks shop carts and checkouts, uses special-case IP ranges, not Googlebot&amp;#x27;s. Do merchant firewall rules from the old page let it in? Google on December 4, 2026 reclassified the crawler that works its way through online shops' product, cart and checkout pages, moving Storebot-Google from its…</p><p>Source: <a href="https://ppc.land/googles-shopping-crawler-may-ignore-robots-txt-on-merchant-center-sites/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google turns Insights Finder into YouTube Insights for advertisers</title>
+      <link>https://ppc.land/google-turns-insights-finder-into-youtube-insights-for-advertisers/</link>
+      <guid isPermaLink="false">ee29c1586cc2b19d</guid>
+      <pubDate>Sat, 05 Dec 2026 21:19:16 GMT</pubDate>
+      <category>Reporting or measurement</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Reporting or measurement · Impact: Low</p><p>Paid and organic reach overlap enters beta for eligible advertisers and agencies, beside AI trend tracking. What changes from the old tool, and who gets access? Google on December 3, 2026 began rolling out YouTube Insights, a research tool for advertisers and agencies that it calls &quot;the evolution of Insights Finder,&quot;…</p><p>Source: <a href="https://ppc.land/google-turns-insights-finder-into-youtube-insights-for-advertisers/">PPC Land</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google&amp;#x27;s off switch for website images no longer covers new PMax campaigns</title>
       <link>https://ppc.land/googles-off-switch-for-website-images-no-longer-covers-new-pmax-campaigns/</link>
@@ -381,30 +405,6 @@
       <pubDate>Mon, 23 Nov 2026 16:30:52 GMT</pubDate>
       <category>Reporting or measurement</category>
       <description><![CDATA[<p><strong>Meta Ads</strong> · Reporting or measurement · Impact: Low</p><p>You can now set up custom attribution… Meta announced custom attribution recently as a way to provide different options for how conversions are reported. If you use a third-party analytics partner, in particular, this could prove useful. How to Set It Up Within the Settings tab of Events Manager, you may see a new…</p><p>Source: <a href="https://www.jonloomer.com/qvt/custom-attribution-setup/">Jon Loomer Digital</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Meta Ads] First Impression Ads</title>
-      <link>https://www.jonloomer.com/qvt/first-impression-ads/</link>
-      <guid isPermaLink="false">6da8627d81757b8c</guid>
-      <pubDate>Mon, 23 Nov 2026 14:30:17 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>This could end badly… A few weeks ago, Meta announced the test of a feature in the US called First Impression Ads . This allows advertisers to book the first ad people see in their feeds. Understand that this isn’t some new ad unit that will look any different or a new placement. It’s not new inventory at all. And that…</p><p>Source: <a href="https://www.jonloomer.com/qvt/first-impression-ads/">Jon Loomer Digital</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads Purchase Signal Annotations Documentation</title>
-      <link>https://www.seroundtable.com/google-ads-purchase-signal-annotations-42587.html</link>
-      <guid isPermaLink="false">36ffce0a681f1555</guid>
-      <pubDate>Mon, 23 Nov 2026 12:21:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google has published a new Google Ads help document on purchase signal annotations . That is the feature you sometimes see in the search ads that have labels like &quot;100+ sold last 30 days.&quot; These are aimed at highlighting ads with high-demand items by showcasing purchase volume. We actually saw this ad label in the wild…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-purchase-signal-annotations-42587.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads surcharges hit 3% in France and Italy from January 2027</title>
-      <link>https://ppc.land/google-ads-surcharges-hit-3-in-france-and-italy-from-january-2027/</link>
-      <guid isPermaLink="false">185e60d4e138a68c</guid>
-      <pubDate>Sun, 22 Nov 2026 19:30:39 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Turkey&amp;#x27;s rate halves to 2.25% as Italy rises from 2.5% and France from 2%, billed by where ads are served. What the invoice shows and what Google won&amp;#x27;t refund. Google will raise the surcharge it adds to advertising bills for ads served in France and Italy to 3% on January 1, 2027, and will cut the equivalent…</p><p>Source: <a href="https://ppc.land/google-ads-surcharges-hit-3-in-france-and-italy-from-january-2027/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

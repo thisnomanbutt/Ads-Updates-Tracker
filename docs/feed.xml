@@ -5,7 +5,39 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 02:01:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:28:35 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.</title>
+      <link>https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/</link>
+      <guid isPermaLink="false">04cd69e36341112a</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <category>Reporting or measurement</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Reporting or measurement · Impact: Medium</p><p>Before you lock your 2027 plan, know what actually worked in 2026, and why. Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities — a year end review partner that helps uncover clear learnings and insights. For example you could say, &quot;Show me 2026 revenue by month and…</p><p>Source: <a href="https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/">Google Ads &amp; Commerce Blog</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads Lets You Dismiss All Recommendations For Time Period</title>
+      <link>https://www.seroundtable.com/google-ads-dismiss-recommendations-time-period-42708.html</link>
+      <guid isPermaLink="false">f8774124bb0da3c6</guid>
+      <pubDate>Tue, 08 Dec 2026 12:41:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google Ads updated the feature to dismiss recommendations in the advertiser console to let you specify (a) if you want to dismiss this recommendation or all current and future recommendations and (b) for how long you want to dismiss those recommendations. This was spotted by Jordan Fry on X and Jason Duke who sent me…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-dismiss-recommendations-time-period-42708.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads Suggested Reporting Columns</title>
+      <link>https://www.seroundtable.com/google-ads-suggested-columns-42693.html</link>
+      <guid isPermaLink="false">75b43e119d6a528e</guid>
+      <pubDate>Tue, 08 Dec 2026 12:11:00 GMT</pubDate>
+      <category>Reporting or measurement</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Reporting or measurement · Impact: Low</p><p>Google Ads is now testing showing &quot;suggested&quot; columns within reporting on the Account, Campaign, Ad Group or Ad reporting levels. You may see Google label a column attribute as &quot;suggested&quot; when you click into the various metrics you can view in the Google Ads advertiser console. This was spotted by Thomas Eccel who…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-suggested-columns-42693.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Nielsen splits in four as Google hires to bring ads into the Gemini app</title>
+      <link>https://ppc.land/nielsen-splits-in-four-as-google-hires-to-bring-ads-into-the-gemini-app/</link>
+      <guid isPermaLink="false">307b562250043487</guid>
+      <pubDate>Tue, 08 Dec 2026 06:20:29 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Nielsen split into four units, Google posted a job to put ads in Gemini, DoorDash&amp;#x27;s breach hit 273.9m emails and The New York Times agreed to buy Letterboxd. PPC Land is now also on WhatsApp, with a new PPC Land channel carrying its stories. WhatsApp channels are muted by default, so open the PPC Land channel and…</p><p>Source: <a href="https://ppc.land/nielsen-splits-in-four-as-google-hires-to-bring-ads-into-the-gemini-app/">PPC Land</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Merchant Center&amp;#x27;s Promotions report loses sale price clicks to new scorecard</title>
       <link>https://ppc.land/merchant-centers-promotions-report-loses-sale-price-clicks-to-new-scorecard/</link>
@@ -373,38 +405,6 @@
       <pubDate>Sun, 29 Nov 2026 08:18:09 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Spend slid from Shopping into Display and YouTube in Benjamin Wenner&amp;#x27;s Performance Max accounts despite clean feeds. Was Google&amp;#x27;s August 17 change the cause? Benjamin Wenner , a performance marketing lead who writes for Search Engine Land , says the Google Performance Max campaigns he works on have started…</p><p>Source: <a href="https://ppc.land/googles-automated-campaigns-break-10x-more-often-since-august-ppc-lead-says/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google drops fixed ad limits from AdSense search rules in January</title>
-      <link>https://ppc.land/google-drops-fixed-ad-limits-from-adsense-search-rules-in-january/</link>
-      <guid isPermaLink="false">9fbcaa42bfea5f68</guid>
-      <pubDate>Sat, 28 Nov 2026 20:52:39 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Caps of three ad units per desktop page and eight side ads vanish for site-search publishers. New bans on repeat ads and interstitials start January 17, 2027. Google will merge its two rulebooks for search ads on publisher websites into a single policy on January 17, 2027, according to an entry in the AdSense policy…</p><p>Source: <a href="https://ppc.land/google-drops-fixed-ad-limits-from-adsense-search-rules-in-january/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google now subtracts its fee from Direct Pay bids before they compete</title>
-      <link>https://ppc.land/google-now-subtracts-its-fee-from-direct-pay-bids-before-they-compete/</link>
-      <guid isPermaLink="false">daa42a70c8c21224</guid>
-      <pubDate>Sat, 28 Nov 2026 20:26:19 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Ad Manager 360 publishers paid directly by any of 18 listed exchanges got the switch on Nov 10, nine days late. Reports will show gross bids until early 2027. Google has changed how its ad server values bids from Open Bidding Direct Pay, the Google Ad Manager setup in which an outside ad exchange pays a publisher…</p><p>Source: <a href="https://ppc.land/google-now-subtracts-its-fee-from-direct-pay-bids-before-they-compete/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google&amp;#x27;s Ads API turns on headline overlays for new Demand Gen videos</title>
-      <link>https://ppc.land/googles-ads-api-turns-on-headline-overlays-for-new-demand-gen-videos/</link>
-      <guid isPermaLink="false">f900c3e79c132240</guid>
-      <pubDate>Sat, 28 Nov 2026 20:22:32 GMT</pubDate>
-      <category>API or developer</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · API or developer · Impact: Low</p><p>Ads built in older API versions stay opted out, splitting defaults by version. Spend caps for Display and partner sites came too. Which accounts can use them? Google has set new Demand Gen video ads created through version 26 of its Ads API to carry the advertiser's own headline text laid over the video, unless the…</p><p>Source: <a href="https://ppc.land/googles-ads-api-turns-on-headline-overlays-for-new-demand-gen-videos/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google&amp;#x27;s iPhone ad code gets no new CocoaPods versions after December 2</title>
-      <link>https://ppc.land/googles-iphone-ad-code-gets-no-new-cocoapods-versions-after-december-2/</link>
-      <guid isPermaLink="false">93fa3d4907715943</guid>
-      <pubDate>Sat, 28 Nov 2026 20:21:08 GMT</pubDate>
-      <category>New feature</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · New feature · Impact: Low</p><p>AdMob and Ad Manager apps on CocoaPods keep existing versions but get no new fixes. Swift Package Manager is the path, and Xcode 27 builds already need a patch. Google will stop publishing new versions of its iOS advertising toolkit and its mediation adapters to CocoaPods when the CocoaPods Specs repository becomes…</p><p>Source: <a href="https://ppc.land/googles-iphone-ad-code-gets-no-new-cocoapods-versions-after-december-2/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

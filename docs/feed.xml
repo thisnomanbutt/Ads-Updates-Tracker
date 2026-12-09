@@ -5,7 +5,39 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:28:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:24:28 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google gives Ad Manager publishers until March 2028 to move off its old API</title>
+      <link>https://ppc.land/google-gives-ad-manager-publishers-until-march-2028-to-move-off-its-old-api/</link>
+      <guid isPermaLink="false">59e773a4f80ec579</guid>
+      <pubDate>Wed, 09 Dec 2026 10:25:10 GMT</pubDate>
+      <category>API or developer</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · API or developer · Impact: Low</p><p>New publisher integrations are locked out of the old API from February 1, 2027, and v202608 is its final version. What must change in code already running? On December 8, 2026, Google declared its REST-based Google Ad Manager API generally available and, in the same announcement, deprecated the older Ad Manager SOAP…</p><p>Source: <a href="https://ppc.land/google-gives-ad-manager-publishers-until-march-2028-to-move-off-its-old-api/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google edited its ad targeting rulebook six times in under a year</title>
+      <link>https://ppc.land/google-edited-its-ad-targeting-rulebook-six-times-in-under-a-year/</link>
+      <guid isPermaLink="false">429d48b16ea53b41</guid>
+      <pubDate>Wed, 09 Dec 2026 07:55:29 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Custom segments reached restricted Display ads, alcohol won YouTube personalization and Indian rummy apps lost it. Which audiences still work for sensitive ads? Google posted six notices about its Personalized advertising policy for Google Ads between November 25, 2025 and November 11, 2026, starting with a December…</p><p>Source: <a href="https://ppc.land/google-edited-its-ad-targeting-rulebook-six-times-in-under-a-year/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads lets advertisers snooze recommendations until a date they pick</title>
+      <link>https://ppc.land/google-ads-lets-advertisers-snooze-recommendations-until-a-date-they-pick/</link>
+      <guid isPermaLink="false">51031eda5b2d7508</guid>
+      <pubDate>Tue, 08 Dec 2026 21:18:23 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Advertisers turning down a suggestion now pick 7 days, 30 days, 60 days, 6 months or a custom end date. Google&amp;#x27;s help page still describes only 30 or 60 days. Google Ads has changed what happens when an advertiser turns down one of its automated suggestions. The dismiss option in the Google Ads interface now asks…</p><p>Source: <a href="https://ppc.land/google-ads-lets-advertisers-snooze-recommendations-until-a-date-they-pick/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Nick Fox: Google Is Reinventing Its Search Ads Experience</title>
+      <link>https://www.seroundtable.com/google-reinventing-search-ads-42720.html</link>
+      <guid isPermaLink="false">fc57b9a1233ae38d</guid>
+      <pubDate>Tue, 08 Dec 2026 20:15:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google is &quot;reinventing the advertising experience&quot; within Google Search as it reinvests in the search experience, said Nick Fox, Senior Vice President of Knowledge &amp; Information at Google. Fox said this in an interview with Andrew Nusca, Editorial Director, Brainstorm at Fortune Magazine. The interview covered these…</p><p>Source: <a href="https://www.seroundtable.com/google-reinventing-search-ads-42720.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.</title>
       <link>https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/</link>
@@ -373,38 +405,6 @@
       <pubDate>Sun, 29 Nov 2026 17:28:41 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Retailers need item-level cart data to qualify, and 1,500 sales show as 1K+. Shoppers in the EEA, UK and Switzerland miss out. How high is the privacy cutoff? Google has published a help page explaining the &quot;100+ sold last 30 days&quot; labels that have been appearing on some Shopping ads, and the explanation carries a…</p><p>Source: <a href="https://ppc.land/googles-100-sold-shopping-badges-count-only-sales-credited-to-its-ads/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads lets new Performance Max campaigns limit Display spend at setup</title>
-      <link>https://ppc.land/google-ads-lets-new-performance-max-campaigns-limit-display-spend-at-setup/</link>
-      <guid isPermaLink="false">668fded1f531e259</guid>
-      <pubDate>Sun, 29 Nov 2026 17:27:27 GMT</pubDate>
-      <category>New feature</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · New feature · Impact: Low</p><p>Promotion mode now sits in the same budget step, lowering return targets by up to 90% for sales of 3 to 14 days. Which campaigns does the fine print leave out? Google has added two budget settings to the screen advertisers use to build a new Performance Max campaign: channel prioritization, which decides where money is…</p><p>Source: <a href="https://ppc.land/google-ads-lets-new-performance-max-campaigns-limit-display-spend-at-setup/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Meta Ads] Meta carried 1,563 ads that broke India&amp;#x27;s ad code, watchdog finds</title>
-      <link>https://ppc.land/meta-carried-1-563-ads-that-broke-indias-ad-code-watchdog-finds/</link>
-      <guid isPermaLink="false">9e7aa4ff68d8c5b0</guid>
-      <pubDate>Sun, 29 Nov 2026 17:14:39 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>Paid posts made up 90% of the Meta cases, and offshore betting led all sectors with 590 ads despite a 2025 ban. What the watchdog now wants from platforms. India's advertising watchdog found 2,173 ads that broke its code between April and September 2026, and 1,563 of them ran on Meta's platforms, according to the…</p><p>Source: <a href="https://ppc.land/meta-carried-1-563-ads-that-broke-indias-ad-code-watchdog-finds/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads bans healthcare campaigns from its appointment-booking goal</title>
-      <link>https://ppc.land/google-ads-bans-healthcare-campaigns-from-its-appointment-booking-goal/</link>
-      <guid isPermaLink="false">2d90a7fa3fb81989</guid>
-      <pubDate>Sun, 29 Nov 2026 08:39:13 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Service firms can pool bookings from 500-plus partner apps, websites and ad calls into one goal. Clinics may see the option in accounts but must not use it. Google Ads has a conversion goal built for businesses that sell by appointment, and healthcare campaigns are not allowed to use it. According to Google's help page…</p><p>Source: <a href="https://ppc.land/google-ads-bans-healthcare-campaigns-from-its-appointment-booking-goal/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google&amp;#x27;s automated campaigns break 10x more often since August, PPC lead says</title>
-      <link>https://ppc.land/googles-automated-campaigns-break-10x-more-often-since-august-ppc-lead-says/</link>
-      <guid isPermaLink="false">2dcc17fdc1a44089</guid>
-      <pubDate>Sun, 29 Nov 2026 08:18:09 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Spend slid from Shopping into Display and YouTube in Benjamin Wenner&amp;#x27;s Performance Max accounts despite clean feeds. Was Google&amp;#x27;s August 17 change the cause? Benjamin Wenner , a performance marketing lead who writes for Search Engine Land , says the Google Performance Max campaigns he works on have started…</p><p>Source: <a href="https://ppc.land/googles-automated-campaigns-break-10x-more-often-since-august-ppc-lead-says/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

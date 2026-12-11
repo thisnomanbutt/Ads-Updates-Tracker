@@ -5,7 +5,31 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 22:46:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:08:16 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google Ads: Smart Bidding Continuously Learns In The Background</title>
+      <link>https://www.seroundtable.com/google-ads-smart-bidding-continuously-learns-42733.html</link>
+      <guid isPermaLink="false">07b0490872f82f16</guid>
+      <pubDate>Fri, 11 Dec 2026 12:11:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google Ads updated its Performance Max help document with several changes, including a new statement: &quot;Smart Bidding continuously learns in the background.&quot; Google also updated the learning period section, performance evaluation, budget changes, bidding and targeting changes, and more. Google Ads seems to have moved…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-smart-bidding-continuously-learns-42733.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Spotify cuts 400 jobs as YouTube lets viewers buy straight from its ads</title>
+      <link>https://ppc.land/spotify-cuts-400-jobs-as-youtube-lets-viewers-buy-straight-from-its-ads/</link>
+      <guid isPermaLink="false">83acf51a9264a62d</guid>
+      <pubDate>Fri, 11 Dec 2026 07:26:32 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Spotify cut 400 jobs and merged its ad teams, YouTube added checkout inside ads, Germany&amp;#x27;s cartel office flagged AI shopping agents and the ICO set final rules. PPC Land is now also on WhatsApp, with a new PPC Land channel carrying its stories. WhatsApp channels are muted by default, so open the PPC Land channel…</p><p>Source: <a href="https://ppc.land/spotify-cuts-400-jobs-as-youtube-lets-viewers-buy-straight-from-its-ads/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google cuts spelling rules from its YouTube ad page but still enforces them</title>
+      <link>https://ppc.land/google-cuts-spelling-rules-from-its-youtube-ad-page-but-still-enforces-them/</link>
+      <guid isPermaLink="false">6a4f13741541daee</guid>
+      <pubDate>Thu, 10 Dec 2026 22:50:35 GMT</pubDate>
+      <category>Policy or compliance</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Policy or compliance · Impact: Low</p><p>Spelling and blurred-image examples left the YouTube and Discover ad page by December 5, four days after notice. The standards still apply; where are they now? Google has removed the &quot;Quality checks&quot; section from its YouTube and Discover Feed ad requirements , carrying out a deletion it announced in a policy notice…</p><p>Source: <a href="https://ppc.land/google-cuts-spelling-rules-from-its-youtube-ad-page-but-still-enforces-them/">PPC Land</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google bans prediction market ads in Utah, the sixth US state shut out</title>
       <link>https://ppc.land/google-bans-prediction-market-ads-in-utah-the-sixth-us-state-shut-out/</link>
@@ -381,30 +405,6 @@
       <pubDate>Thu, 03 Dec 2026 07:25:42 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>Over 4.7% higher 28-day return on ad spend in Meta&amp;#x27;s Android test; Playrix paid 37.6% less per in-app purchase. iOS is still in testing, with no date given. On December 2, 2026, Meta added a 28-day optimization window to value optimization for app campaigns, so that its ads system can weigh the money people spend…</p><p>Source: <a href="https://ppc.land/meta-lets-android-app-ads-chase-four-weeks-of-in-app-spending-not-one/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads gets European visitor IP addresses from Analytics in 2027</title>
-      <link>https://ppc.land/google-ads-gets-european-visitor-ip-addresses-from-analytics-in-2027/</link>
-      <guid isPermaLink="false">2a30b812d2ac46aa</guid>
-      <pubDate>Thu, 03 Dec 2026 07:15:45 GMT</pubDate>
-      <category>Reporting or measurement</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Reporting or measurement · Impact: Low</p><p>Linked Analytics properties will pass encrypted IPs of EEA, UK and Swiss visitors to Google Ads. Consent stays with site owners, so what must banners now say? On December 2, 2026, Google Analytics told account holders that IP addresses collected by its tag and by the Firebase SDK will start flowing to linked Google Ads…</p><p>Source: <a href="https://ppc.land/google-ads-gets-european-visitor-ip-addresses-from-analytics-in-2027/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] 6 tips to stay safe online and spot modern advertising scams</title>
-      <link>https://blog.google/products/ads-commerce/how-to-spot-scam-ads/</link>
-      <guid isPermaLink="false">83580654b30a1905</guid>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Medium</p><p>From spotting deepfakes to upgrading your security with passkeys, here are six simple ways to outsmart bad actors this holiday season — and all year long. Your browser does not support the audio element. We’re sharing six tips to help you spot deceptive ads and protect your personal information during the holiday…</p><p>Source: <a href="https://blog.google/products/ads-commerce/how-to-spot-scam-ads/">Google Ads &amp; Commerce Blog</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads AI Disclosure Label: Ad Created Or Edited With AI</title>
-      <link>https://www.seroundtable.com/google-ai-disclosure-ad-label-42656.html</link>
-      <guid isPermaLink="false">55d1e87b282992fd</guid>
-      <pubDate>Wed, 02 Dec 2026 12:31:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>We know Google Ads labels some ads with AI labels , such as made with AI or edited with AI in some regions . Here is a new label format that says &quot;AI Disclosure: Ad created or edited with AI.&quot; This new format for AI labels on Google Ads was spotted by Govind Singh who posted this screenshot on X : Google's help…</p><p>Source: <a href="https://www.seroundtable.com/google-ai-disclosure-ad-label-42656.html">Search Engine Roundtable</a></p>]]></description>
     </item>
   </channel>
 </rss>

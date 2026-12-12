@@ -1,8 +1,31 @@
 {
-  "updatedAt": "2026-12-11T15:08:14.872Z",
+  "updatedAt": "2026-12-12T09:35:43.492Z",
   "model": null,
-  "count": 421,
+  "count": 422,
   "items": [
+    {
+      "id": "b02b28882119cca2",
+      "title": "Google says China ad data suit rests on 8 of 60 test page loads",
+      "link": "https://ppc.land/google-says-china-ad-data-suit-rests-on-8-of-60-test-page-loads/",
+      "published": "2026-12-11T21:25:12.000Z",
+      "fetchedAt": "2026-12-12T09:35:43.492Z",
+      "sourceId": "ppc-land",
+      "sourceName": "PPC Land",
+      "sourceType": "press",
+      "platform": "Google Ads",
+      "category": "Feature update",
+      "impact": "Low",
+      "headline": "Google says China ad data suit rests on 8 of 60 test page loads",
+      "summary": "Firms behind two of three China-linked bidders are American, Google argues, in a case over ads on Drugs.com and WebMD. Can a DOJ rule power a wiretap claim? Google asked a federal judge in San Francisco on December 4 to throw out a consolidated class action accusing its ad auctions of sending Americans' browsing data…",
+      "excerpt": "Firms behind two of three China-linked bidders are American, Google argues, in a case over ads on Drugs.com and WebMD. Can a DOJ rule power a wiretap claim? Google asked a federal judge in San Francisco on December 4 to throw out a consolidated class action accusing its ad auctions of sending Americans' browsing data to advertising businesses tied to Baidu, ByteDance and Temu's parent PDD Holdings, arguing in its motion to dismiss that the six named plaintiffs suffered no concrete harm, agreed to the data sharing when they opened Google accounts, and cannot turn a national security regulation into a private wiretapping case. The motion, filed by King & Spalding in In re Google Bulk Sensitive Data Rule Litigation, No. 3:26-cv-01446-CRB, asks Judge Charles R. Breyer of the US District Court for the Northern District of California to dismiss every claim with prejudice. A hearing is set for February 26, 2027. The case seeks to hold Google's own auction system liable through the Justice Department's bulk data rule, a regulation that took effect on April 8, 2025 and restricts transfers of Americans' personal data to China and other \"countries of concern.\" The rule gives private citizens…",
+      "whatChanged": "",
+      "whyItMatters": "",
+      "action": "",
+      "products": [],
+      "effectiveDate": "",
+      "followUp": false,
+      "aiSummary": false
+    },
     {
       "id": "07b0490872f82f16",
       "title": "Google Ads: Smart Bidding Continuously Learns In The Background",

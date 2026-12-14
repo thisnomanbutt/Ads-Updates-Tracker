@@ -1,8 +1,31 @@
 {
-  "updatedAt": "2026-12-13T21:38:49.582Z",
+  "updatedAt": "2026-12-14T14:07:56.023Z",
   "model": null,
-  "count": 428,
+  "count": 429,
   "items": [
+    {
+      "id": "a4f8a3662d2801ae",
+      "title": "Google Ads Manage Call Reporting Help Doc Updated",
+      "link": "https://www.seroundtable.com/google-ads-manage-call-reporting-updated-42751.html",
+      "published": "2026-12-14T12:31:00.000Z",
+      "fetchedAt": "2026-12-14T14:07:56.023Z",
+      "sourceId": "seroundtable",
+      "sourceName": "Search Engine Roundtable",
+      "sourceType": "press",
+      "platform": "Google Ads",
+      "category": "Reporting or measurement",
+      "impact": "Low",
+      "headline": "Google Ads Manage Call Reporting Help Doc Updated",
+      "summary": "Google Ads has updated its help documentation for manage call reporting for your campaigns shortly after I posted about the Google forwarding numbers (GFNs) issues . The update clarified bidding strategy guidance and Google forwarding number behavior. Google made two changes to this document, adding a lot more detail…",
+      "excerpt": "Google Ads has updated its help documentation for manage call reporting for your campaigns shortly after I posted about the Google forwarding numbers (GFNs) issues . The update clarified bidding strategy guidance and Google forwarding number behavior. Google made two changes to this document, adding a lot more detail than was there previously. In short: Bidding strategy guidance : Google has added recommendations for advertisers who disable call reporting, explaining how Maximize conversions and Maximize clicks (or Manual CPC) can be used, along with the trade-offs of each. Google forwarding number behavior : Google has clarified that forwarding numbers remain linked to a business for several weeks after an initial user interaction, even if call reporting is disabled, and that subsequent calls reset this period. Under the important consideratons Google added this to the \"Conversion tracking\" section: If you turn off call reporting, ensure Smart Bidding optimizes effectively with one of the following actions to balance, keeping trade-offs in mind: - Use the Maximize conversions bid strategy: With the Maximize conversions bid strategy, ensure that your campaign has other non-call…",
+      "whatChanged": "",
+      "whyItMatters": "",
+      "action": "",
+      "products": [],
+      "effectiveDate": "",
+      "followUp": false,
+      "aiSummary": false
+    },
     {
       "id": "e1fa9fd66a8888ed",
       "title": "Meta loses final EU appeal against keyword trawl of its internal files",

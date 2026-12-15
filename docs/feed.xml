@@ -5,7 +5,55 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:07:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:57:07 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google Updates Connect Merchant Center Documentation</title>
+      <link>https://www.seroundtable.com/google-updates-connect-merchant-center-42758.html</link>
+      <guid isPermaLink="false">775d47a1180110be</guid>
+      <pubDate>Tue, 15 Dec 2026 12:41:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google made some really large updates to the Connect Merchant Center to a third-party app help documentation . Previously, it was called Link Merchant Center and third-party application , and it changed from a relatively simple guide to linking third-party applications to a more comprehensive guide covering connecting,…</p><p>Source: <a href="https://www.seroundtable.com/google-updates-connect-merchant-center-42758.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Both] Meta opts to pay Australia&amp;#x27;s news levy as half of ChatGPT&amp;#x27;s advertisers leave</title>
+      <link>https://ppc.land/meta-opts-to-pay-australias-news-levy-as-half-of-chatgpts-advertisers-leave/</link>
+      <guid isPermaLink="false">2d9ef6b54e0fe1fc</guid>
+      <pubDate>Tue, 15 Dec 2026 09:03:27 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Both</strong> · Feature update · Impact: Low</p><p>Meta chose Australia&amp;#x27;s 2.75% news levy over publisher deals, half of ChatGPT&amp;#x27;s advertisers left within a month and Google tightened shopping and health rules. PPC Land is now also on WhatsApp, with a new PPC Land channel carrying its stories. WhatsApp channels are muted by default, so open the PPC Land…</p><p>Source: <a href="https://ppc.land/meta-opts-to-pay-australias-news-levy-as-half-of-chatgpts-advertisers-leave/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Meta Ads] Meta moves the memory behind its ad rankings onto local disks</title>
+      <link>https://ppc.land/meta-moves-the-memory-behind-its-ad-rankings-onto-local-disks/</link>
+      <guid isPermaLink="false">2db5563486b4c572</guid>
+      <pubDate>Tue, 15 Dec 2026 03:54:56 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>Hundreds of live pipelines feeding ad ranking switched storage under a 2% hourly mismatch limit. Next on Meta&amp;#x27;s list: a shared framework for future migrations. On December 14, 2026, Meta explained how it moved the real-time data pipelines behind its ads ranking system off a shared remote database and onto the…</p><p>Source: <a href="https://ppc.land/meta-moves-the-memory-behind-its-ad-rankings-onto-local-disks/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Merchant Center To Turn On Automatic Image Improvements</title>
+      <link>https://www.seroundtable.com/google-merchant-center-automatic-image-improvements-42761.html</link>
+      <guid isPermaLink="false">9daf84b5ef281ec8</guid>
+      <pubDate>Tue, 15 Dec 2026 00:20:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google is notifying some Merchant Center merchants that it will enable automatic image improvements for eligible low-resolution images starting January 14, 2027. The email said, &quot;To help keep your products approved, automatic image improvements will turn on for your account on January 14, 2027. Google will attempt to…</p><p>Source: <a href="https://www.seroundtable.com/google-merchant-center-automatic-image-improvements-42761.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads To Update Healthcare &amp; Medical Advertising Policies For 2027</title>
+      <link>https://www.seroundtable.com/google-ads-updates-healthcare-policy-42760.html</link>
+      <guid isPermaLink="false">7e39879dea5f94c5</guid>
+      <pubDate>Mon, 14 Dec 2026 23:15:00 GMT</pubDate>
+      <category>Policy or compliance</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Policy or compliance · Impact: Low</p><p>Google is clarifying its advertising rules for over-the-counter (OTC) medications, pharmaceutical advertisers, and online pharmacies. As a result, Google will update its healthcare and medicines policy in January 2027. Google notified advertisers of this change today with an email that says, &quot;In January 2027, the…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-updates-healthcare-policy-42760.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Meta Ads] Value Rules for Placements Update When Lowering Bids</title>
+      <link>https://www.jonloomer.com/qvt/value-rules-placements-lowering-bids/</link>
+      <guid isPermaLink="false">d70eb32605e5b1fd</guid>
+      <pubDate>Mon, 14 Dec 2026 14:30:01 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>Your value rules for placements are changing. It’s debatable how big this change is, and I’ll address it at the bottom. But some advertisers will not like this update. Let’s take a closer look… What Is Changing As you know, the ability to remove placements from the ad set is going away . This change applies to Sales,…</p><p>Source: <a href="https://www.jonloomer.com/qvt/value-rules-placements-lowering-bids/">Jon Loomer Digital</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google Ads Manage Call Reporting Help Doc Updated</title>
       <link>https://www.seroundtable.com/google-ads-manage-call-reporting-updated-42751.html</link>
@@ -357,54 +405,6 @@
       <pubDate>Sat, 05 Dec 2026 21:21:53 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Storebot-Google, which walks shop carts and checkouts, uses special-case IP ranges, not Googlebot&amp;#x27;s. Do merchant firewall rules from the old page let it in? Google on December 4, 2026 reclassified the crawler that works its way through online shops' product, cart and checkout pages, moving Storebot-Google from its…</p><p>Source: <a href="https://ppc.land/googles-shopping-crawler-may-ignore-robots-txt-on-merchant-center-sites/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google turns Insights Finder into YouTube Insights for advertisers</title>
-      <link>https://ppc.land/google-turns-insights-finder-into-youtube-insights-for-advertisers/</link>
-      <guid isPermaLink="false">ee29c1586cc2b19d</guid>
-      <pubDate>Sat, 05 Dec 2026 21:19:16 GMT</pubDate>
-      <category>Reporting or measurement</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Reporting or measurement · Impact: Low</p><p>Paid and organic reach overlap enters beta for eligible advertisers and agencies, beside AI trend tracking. What changes from the old tool, and who gets access? Google on December 3, 2026 began rolling out YouTube Insights, a research tool for advertisers and agencies that it calls &quot;the evolution of Insights Finder,&quot;…</p><p>Source: <a href="https://ppc.land/google-turns-insights-finder-into-youtube-insights-for-advertisers/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google&amp;#x27;s off switch for website images no longer covers new PMax campaigns</title>
-      <link>https://ppc.land/googles-off-switch-for-website-images-no-longer-covers-new-pmax-campaigns/</link>
-      <guid isPermaLink="false">1dbb0dbf69b0b83d</guid>
-      <pubDate>Sat, 05 Dec 2026 07:59:43 GMT</pubDate>
-      <category>New feature</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · New feature · Impact: Low</p><p>Since December 4, only a campaign-level opt-out keeps landing page images out, yet Google&amp;#x27;s API reference still points to the account switch. Which rule holds? Google's account-wide switch for images taken from advertisers' websites stopped governing new Performance Max campaigns on December 4, 2026, the date…</p><p>Source: <a href="https://ppc.land/googles-off-switch-for-website-images-no-longer-covers-new-pmax-campaigns/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Same clicks, fewer impressions: Google fixes its free hotel link count</title>
-      <link>https://ppc.land/same-clicks-fewer-impressions-google-fixes-its-free-hotel-link-count/</link>
-      <guid isPermaLink="false">54daf1517fe5f81f</guid>
-      <pubDate>Fri, 04 Dec 2026 21:08:01 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Hotels and booking sites face lower free booking link impression counts from December 1, 2026, as duplicates go. CTR may rise. How large is the correction? Google changed how Hotel Center counts impressions for free hotel booking links on December 1, 2026, so that a listing is no longer counted more than once when its…</p><p>Source: <a href="https://ppc.land/same-clicks-fewer-impressions-google-fixes-its-free-hotel-link-count/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google lets rival booking and shopping sites into its AI answers in Europe</title>
-      <link>https://ppc.land/google-lets-rival-booking-and-shopping-sites-into-its-ai-answers-in-europe/</link>
-      <guid isPermaLink="false">afbc0e4eb5a3225b</guid>
-      <pubDate>Fri, 04 Dec 2026 21:03:07 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Travel and comparison platforms qualify only if Search Console keeps their content in AI answers. Hotels ride along beside them. Opting out now has a price. Google today updated its Search Central documentation to say that the aggregator feature and the supplier feature, two results boxes that give booking platforms,…</p><p>Source: <a href="https://ppc.land/google-lets-rival-booking-and-shopping-sites-into-its-ai-answers-in-europe/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads Exact &amp; Phrase Match Are Eligible For AI Overviews &amp; AI Mode</title>
-      <link>https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html</link>
-      <guid isPermaLink="false">4e565156ff48e6d0</guid>
-      <pubDate>Fri, 04 Dec 2026 12:51:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>When Google expanded ads within AI Mode to more countries on October 28, 2026, Google also updated its help document on ads in AI-powered experiences in Google Search to say &quot;Exact and phrase match keywords on Search are eligible when a user's query expresses direct commercial intent.&quot; Google also added the ads can…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Merchant Center Can Generate Your Shipping Policy Using AI</title>
-      <link>https://www.seroundtable.com/google-merchant-center-generate-your-shipping-policy-42669.html</link>
-      <guid isPermaLink="false">02268bcf840b4fed</guid>
-      <pubDate>Fri, 04 Dec 2026 12:41:00 GMT</pubDate>
-      <category>Policy or compliance</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Policy or compliance · Impact: Low</p><p>Google added a new feature to Google Merchant Center that lets you generate your shipping policy. This seems to use AI to generate your shipping policy by asking you a few questions, and it already understands your website and your products. This update was spotted by Menachem Ani who posted this on X and said, &quot;New in…</p><p>Source: <a href="https://www.seroundtable.com/google-merchant-center-generate-your-shipping-policy-42669.html">Search Engine Roundtable</a></p>]]></description>
     </item>
   </channel>
 </rss>

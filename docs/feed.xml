@@ -5,7 +5,71 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:34:56 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:04:43 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google warns Merchant Center edits to WooCommerce products may be overwritten</title>
+      <link>https://ppc.land/google-warns-merchant-center-edits-to-woocommerce-products-may-be-overwritten/</link>
+      <guid isPermaLink="false">39040af366ea345e</guid>
+      <pubDate>Wed, 16 Dec 2026 20:05:46 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>WooCommerce changes usually take 24-48 hours to reach Merchant Center, the rewritten page says. Some UCP links can only be removed on the provider&amp;#x27;s platform. Google has rewritten the help page that tells online sellers how to connect their product accounts to outside commerce platforms, and the new text draws a…</p><p>Source: <a href="https://ppc.land/google-warns-merchant-center-edits-to-woocommerce-products-may-be-overwritten/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] YouTube&amp;#x27;s ad-free tier now comes with its own app icons</title>
+      <link>https://ppc.land/youtubes-ad-free-tier-now-comes-with-its-own-app-icons/</link>
+      <guid isPermaLink="false">f35e56f3fed8ba3c</guid>
+      <pubDate>Wed, 16 Dec 2026 20:00:09 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Premium members also get a TV queue, on-the-go mode on iPhone and Ask Music wherever YouTube Music runs. What do six paid-only perks mean for ad-funded viewing? On December 15, 2026, YouTube started rolling out six features and feature expansions for its paying subscribers, ranging from home screen icons that only they…</p><p>Source: <a href="https://ppc.land/youtubes-ad-free-tier-now-comes-with-its-own-app-icons/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Balance lead volume and lead quality in your Google Ads campaigns.</title>
+      <link>https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/</link>
+      <guid isPermaLink="false">abba933fb9f8e987</guid>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Medium</p><p>Balancing lead volume and quality is a core tension every lead gen marketer knows well. Capturing high-intent prospects shouldn’t mean sacrificing control over lead quality. In the final Ads Decoded episode of 2026, Ads Product Liaison Ginny Marvin sits down with Derrick Isoka, Group Product Manager for Google Ads, to…</p><p>Source: <a href="https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/">Google Ads &amp; Commerce Blog</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Meta Ads] Michigan sues Meta, citing 15 billion scam ads a day</title>
+      <link>https://ppc.land/michigan-sues-meta-citing-15-billion-scam-ads-a-day/</link>
+      <guid isPermaLink="false">4c58dcebfb639594</guid>
+      <pubDate>Wed, 16 Dec 2026 19:44:54 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>Scam ads aimed at older users reached Michigan 10.7 million times, nearly 8 million among people 65 and over. Can state consumer law reach how Meta sells ads? Michigan Attorney General Dana Nessel sued Meta Platforms, Inc. and Instagram, LLC on Monday, December 14, 2026, accusing the companies of knowingly profiting…</p><p>Source: <a href="https://ppc.land/michigan-sues-meta-citing-15-billion-scam-ads-a-day/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Meta Ads] Lithuanian consumer group sues Meta over 1,768 fake Interpol and Europol ads</title>
+      <link>https://ppc.land/lithuanian-consumer-group-sues-meta-over-1-768-fake-interpol-and-europol-ads/</link>
+      <guid isPermaLink="false">e42e860697d6890b</guid>
+      <pubDate>Wed, 16 Dec 2026 19:18:42 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>Ads promising to recover stolen money reached 135,500 accounts via 172 Facebook pages. Can a Vilnius court make Meta stop the copies, not just one ad at a time? Lithuania's Consumer Alliance has taken Meta to court over Facebook advertisements that pose as Interpol and Europol and tell people who have already lost…</p><p>Source: <a href="https://ppc.land/lithuanian-consumer-group-sues-meta-over-1-768-fake-interpol-and-europol-ads/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Meta Ads] Developers can now troubleshoot Marketing API integrations with Meta Social Technologies MCP</title>
+      <link>https://developers.facebook.com/blog/post/2026/12/16/troubleshoot-marketing-api-social-technologies-mcp/</link>
+      <guid isPermaLink="false">a03c5903814c0f82</guid>
+      <pubDate>Wed, 16 Dec 2026 16:44:19 GMT</pubDate>
+      <category>API or developer</category>
+      <description><![CDATA[<p><strong>Meta Ads</strong> · API or developer · Impact: Medium</p><p>Starting today, we’re connecting the benefits of the Marketing API to Social Technologies MCP . This newly released integration lets you ask your AI coding agent to troubleshoot Marketing API specific rate limiting and monitor API usage against quota. When Marketing API requests start failing or slow down, Meta Social…</p><p>Source: <a href="https://developers.facebook.com/blog/post/2026/12/16/troubleshoot-marketing-api-social-technologies-mcp/">Meta for Developers Blog</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads Can Use Callouts, Site Names Or URLs As RSA Headlines</title>
+      <link>https://www.seroundtable.com/google-ads-callouts-site-names-urls-42775.html</link>
+      <guid isPermaLink="false">46ce2d342c80323c</guid>
+      <pubDate>Wed, 16 Dec 2026 12:41:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google has updated its responsive search ads help documentation to note that up to one callout, site name, or domain URL can now serve as a headline. Google AI may even move that asset from the headline position to the beginning of your description if it predicts better performance. The addition is found under the…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-callouts-site-names-urls-42775.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Merchant Center AI-Generated Short Titles Feature</title>
+      <link>https://www.seroundtable.com/google-merchant-center-auto-short-titles-feature-42771.html</link>
+      <guid isPermaLink="false">ab05af7dc8e96ddd</guid>
+      <pubDate>Wed, 16 Dec 2026 12:31:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google Merchant Center has added a new Short titles feature that uses AI to make your provided titles fit other formats. &quot;Google can automatically add short titles to help improve your performance on visual surfaces like YouTube and Discover, where longer titles often get cut off,&quot; Google wrote. Yash Mandlesha posted…</p><p>Source: <a href="https://www.seroundtable.com/google-merchant-center-auto-short-titles-feature-42771.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google puts checkout inside US YouTube ads, on phones and TVs</title>
       <link>https://ppc.land/google-puts-checkout-inside-us-youtube-ads-on-phones-and-tvs/</link>
@@ -341,70 +405,6 @@
       <pubDate>Mon, 07 Dec 2026 20:22:00 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google Merchant Center is rolling out a new Unified Pricing View that shows you a centralized dashboard pricing strategy across Google. Google said this allows &quot;you to evaluate your overall pricing impact at a glance without having to switch between multiple reports.&quot; This also includes a new Unified pricing…</p><p>Source: <a href="https://www.seroundtable.com/google-merchant-center-unified-pricing-view-42706.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads Are Coming To Gemini Suggests Google Job Posting</title>
-      <link>https://www.seroundtable.com/google-ads-to-gemini-42692.html</link>
-      <guid isPermaLink="false">a9c5c8a80b139193</guid>
-      <pubDate>Mon, 07 Dec 2026 12:41:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>For the past year or two, Google has repeatedly said it has no plans to bring ads to Gemini or the Gemini app. Well, that might change, as a new Google job listing says it is looking to bring advertising to the Gemini app. &quot;Google is planning to bring ads to its Gemini artificial-intelligence products, a recent job…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-to-gemini-42692.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Meta Ads] 28-Day Conversion Window for Value Optimization of App Ads</title>
-      <link>https://www.jonloomer.com/qvt/28-day-conversion-window-value-optimization-app-ads/</link>
-      <guid isPermaLink="false">d373cb3be9cdba50</guid>
-      <pubDate>Mon, 07 Dec 2026 12:30:07 GMT</pubDate>
-      <category>Reporting or measurement</category>
-      <description><![CDATA[<p><strong>Meta Ads</strong> · Reporting or measurement · Impact: Low</p><p>28-day optimization is back. Well, sort of… The update is for app promotion when you want purchases. Advertisers focused on in-app purchases can optimize for the number or value of conversions. If you optimize for value, Meta can prioritize people who spend the most in your app. Meta’s announcement should help app…</p><p>Source: <a href="https://www.jonloomer.com/qvt/28-day-conversion-window-value-optimization-app-ads/">Jon Loomer Digital</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads Excluded Products Filter</title>
-      <link>https://www.seroundtable.com/google-ads-filter-excluded-products-42687.html</link>
-      <guid isPermaLink="false">13846cfe7c8e4a38</guid>
-      <pubDate>Mon, 07 Dec 2026 12:21:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google Ads has a new feature for advertisers to quickly filter excluded products by (a) display excluded products or (b) hide excluded products. This should make it a bit faster to go through your products ads within Google Ads. This was spotted by Yash Mandlesha who wrote on LinkedIn , &quot;Google has added a new filter…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-filter-excluded-products-42687.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google tests product descriptions on Shopping ads at the bottom of AI Mode</title>
-      <link>https://ppc.land/google-tests-product-descriptions-on-shopping-ads-at-the-bottom-of-ai-mode/</link>
-      <guid isPermaLink="false">d80e7e7ca172f6af</guid>
-      <pubDate>Sun, 06 Dec 2026 09:34:04 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Some retailers&amp;#x27; sponsored product cards showed short feature lines on December 1, per Search Engine Watch. Google has not said whether its own AI writes them. Google is testing short product descriptions on the Shopping ads that sit at the bottom of AI Mode answers, according to Search Engine Watch , which…</p><p>Source: <a href="https://ppc.land/google-tests-product-descriptions-on-shopping-ads-at-the-bottom-of-ai-mode/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] YouTube&amp;#x27;s top TV ad slot now fits up to six videos for the price of one</title>
-      <link>https://ppc.land/youtubes-top-tv-ad-slot-now-fits-up-to-six-videos-for-the-price-of-one/</link>
-      <guid isPermaLink="false">fcfe982d6327e5f9</guid>
-      <pubDate>Sun, 06 Dec 2026 09:32:58 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Advertisers booking the Masthead can add 2 to 5 shelf videos on TV at no extra cost, and the plays add public views. Desktop gets the immersive layout in 2027. Google has added a row of up to five supporting videos to the YouTube Masthead on television screens, according to the current version of its YouTube Masthead…</p><p>Source: <a href="https://ppc.land/youtubes-top-tv-ad-slot-now-fits-up-to-six-videos-for-the-price-of-one/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] One comparison site wins the whole carousel in Google&amp;#x27;s Europe Shopping test</title>
-      <link>https://ppc.land/one-comparison-site-wins-the-whole-carousel-in-googles-europe-shopping-test/</link>
-      <guid isPermaLink="false">4b0d146a28e0a469</guid>
-      <pubDate>Sun, 06 Dec 2026 09:30:12 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Winning CSS gets a non-clickable logo header and the first slot, with one reserved slot by default. Controls land in January; the winner rule is unpublished. Google has begun showing some searchers in Europe a Shopping ads carousel in which a single comparison shopping service takes over the unit, its logo and name…</p><p>Source: <a href="https://ppc.land/one-comparison-site-wins-the-whole-carousel-in-googles-europe-shopping-test/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google lets exact and phrase match ads into its AI answers</title>
-      <link>https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/</link>
-      <guid isPermaLink="false">50a0b7595eff970d</guid>
-      <pubDate>Sun, 06 Dec 2026 09:26:23 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Search advertisers qualify only on queries with direct commercial intent, Google confirmed on December 4. Longer AI questions stay with broad match and AI Max. Google has confirmed that Search campaigns built on exact and phrase match keywords can now place ads inside AI Overviews and AI Mode, the AI-written answers in…</p><p>Source: <a href="https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Both] Google&amp;#x27;s Search app pins its own contact banner over advertisers&amp;#x27; pages</title>
-      <link>https://ppc.land/googles-search-app-pins-its-own-contact-banner-over-advertisers-pages/</link>
-      <guid isPermaLink="false">f4f06ecee507eea7</guid>
-      <pubDate>Sun, 06 Dec 2026 09:24:13 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Both</strong> · Feature update · Impact: Low</p><p>On by default for eligible lead campaigns, the beta bar offers Call, WhatsApp or Request demo under a Google logo. Who controls it, and who counts the leads? Google Ads has published documentation for featured actions , a beta feature that shows a Google-branded contact banner at the top of the screen when a visitor…</p><p>Source: <a href="https://ppc.land/googles-search-app-pins-its-own-contact-banner-over-advertisers-pages/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

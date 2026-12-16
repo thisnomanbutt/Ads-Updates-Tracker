@@ -5,7 +5,23 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:57:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:34:56 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google puts checkout inside US YouTube ads, on phones and TVs</title>
+      <link>https://ppc.land/google-puts-checkout-inside-us-youtube-ads-on-phones-and-tvs/</link>
+      <guid isPermaLink="false">37fa27106d9416d1</guid>
+      <pubDate>Tue, 15 Dec 2026 21:54:13 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Demand Gen and Performance Max ads can now sell from Merchant Center feeds, and Shopify adds Canada and Australia. Who sees the sale, and what does it cost? Google has started rolling out checkout inside YouTube ads across the United States, so that a viewer who sees a product in an ad on a phone or a living-room…</p><p>Source: <a href="https://ppc.land/google-puts-checkout-inside-us-youtube-ads-on-phones-and-tvs/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads Rolls Out Four AI Max Updates This Week</title>
+      <link>https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html</link>
+      <guid isPermaLink="false">e6b60d6c5c6dceaa</guid>
+      <pubDate>Tue, 15 Dec 2026 17:35:00 GMT</pubDate>
+      <category>New feature</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · New feature · Impact: Low</p><p>Ginny Marvin, the Google Ads Liaison, announced four new AI Max features aimed to &quot;make managing AI Max campaigns easier.&quot; These are rolling out this week and Ginny Marvin posted these updates across X and LinkedIn and wrote: Use new filters to quickly find campaigns using AI Max or text customization. No more naming…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google Updates Connect Merchant Center Documentation</title>
       <link>https://www.seroundtable.com/google-updates-connect-merchant-center-42758.html</link>
@@ -389,22 +405,6 @@
       <pubDate>Sun, 06 Dec 2026 09:24:13 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Both</strong> · Feature update · Impact: Low</p><p>On by default for eligible lead campaigns, the beta bar offers Call, WhatsApp or Request demo under a Google logo. Who controls it, and who counts the leads? Google Ads has published documentation for featured actions , a beta feature that shows a Google-branded contact banner at the top of the screen when a visitor…</p><p>Source: <a href="https://ppc.land/googles-search-app-pins-its-own-contact-banner-over-advertisers-pages/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] UK adults pick streaming TV over YouTube for ad attention, 32% to 20%</title>
-      <link>https://ppc.land/uk-adults-pick-streaming-tv-over-youtube-for-ad-attention-32-to-20/</link>
-      <guid isPermaLink="false">f34e59830ecee73e</guid>
-      <pubDate>Sat, 05 Dec 2026 21:57:20 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Ads on news sites make new brands seem more trustworthy than social media for 56% of 2,400 adults in six markets. How much can a video ad seller&amp;#x27;s poll prove? Streaming television is where UK viewers say they are most likely to pay attention to a video advertisement, according to a study released by ShowHeroes and…</p><p>Source: <a href="https://ppc.land/uk-adults-pick-streaming-tv-over-youtube-for-ad-attention-32-to-20/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google&amp;#x27;s Shopping crawler may ignore robots.txt on Merchant Center sites</title>
-      <link>https://ppc.land/googles-shopping-crawler-may-ignore-robots-txt-on-merchant-center-sites/</link>
-      <guid isPermaLink="false">6a42e02025afd05f</guid>
-      <pubDate>Sat, 05 Dec 2026 21:21:53 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Storebot-Google, which walks shop carts and checkouts, uses special-case IP ranges, not Googlebot&amp;#x27;s. Do merchant firewall rules from the old page let it in? Google on December 4, 2026 reclassified the crawler that works its way through online shops' product, cart and checkout pages, moving Storebot-Google from its…</p><p>Source: <a href="https://ppc.land/googles-shopping-crawler-may-ignore-robots-txt-on-merchant-center-sites/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

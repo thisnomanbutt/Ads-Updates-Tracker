@@ -5,7 +5,31 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:53:25 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:07:11 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google puts ads inside its AI search answers in Brazil and Mexico</title>
+      <link>https://ppc.land/google-puts-ads-inside-its-ai-search-answers-in-brazil-and-mexico/</link>
+      <guid isPermaLink="false">141eba6beceb074c</guid>
+      <pubDate>Thu, 17 Dec 2026 07:49:15 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Brazil&amp;#x27;s rollout began with a small share of users on November 26. Google&amp;#x27;s help page still lists English only - will Portuguese and Spanish queries carry ads? On December 16, 2026, Google extended advertising inside the AI-generated answers of its search engine to users in Brazil and Mexico, according to a…</p><p>Source: <a href="https://ppc.land/google-puts-ads-inside-its-ai-search-answers-in-brazil-and-mexico/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google&amp;#x27;s mediation adapters drop its old Android ad SDK in early 2027</title>
+      <link>https://ppc.land/googles-mediation-adapters-drop-its-old-android-ad-sdk-in-early-2027/</link>
+      <guid isPermaLink="false">0fa99d1fd8c0773b</guid>
+      <pubDate>Thu, 17 Dec 2026 07:36:50 GMT</pubDate>
+      <category>API or developer</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · API or developer · Impact: Low</p><p>Apps staying on the Legacy SDK must exclude Next-Gen in Gradle to take new adapters. Unity 11.7.0 and Flutter 9.3.0 do it for them; support ends June 30, 2027. Android apps that sell ad space through Google's mediation tools face a build change next year if they want new adapter versions without first moving to…</p><p>Source: <a href="https://ppc.land/googles-mediation-adapters-drop-its-old-android-ad-sdk-in-early-2027/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Both] AppLovin bids $1.5bn for Criteo as Google walls off search results past 30</title>
+      <link>https://ppc.land/applovin-bids-1-5bn-for-criteo-as-google-walls-off-search-results-past-30/</link>
+      <guid isPermaLink="false">20b1d8fb9a179f73</guid>
+      <pubDate>Thu, 17 Dec 2026 06:37:52 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Both</strong> · Feature update · Impact: Low</p><p>AppLovin made a $1.5bn cash offer for Criteo, Google put search results past page three behind a login and Michigan sued Meta over 15 billion scam ads a day. PPC Land is now also on WhatsApp, with a new PPC Land channel carrying its stories. WhatsApp channels are muted by default, so open the PPC Land channel and tap…</p><p>Source: <a href="https://ppc.land/applovin-bids-1-5bn-for-criteo-as-google-walls-off-search-results-past-30/">PPC Land</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google warns Merchant Center edits to WooCommerce products may be overwritten</title>
       <link>https://ppc.land/google-warns-merchant-center-edits-to-woocommerce-products-may-be-overwritten/</link>
@@ -381,30 +405,6 @@
       <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
       <category>Reporting or measurement</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Reporting or measurement · Impact: Medium</p><p>Before you lock your 2027 plan, know what actually worked in 2026, and why. Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities — a year end review partner that helps uncover clear learnings and insights. For example you could say, &quot;Show me 2026 revenue by month and…</p><p>Source: <a href="https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/">Google Ads &amp; Commerce Blog</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads Lets You Dismiss All Recommendations For Time Period</title>
-      <link>https://www.seroundtable.com/google-ads-dismiss-recommendations-time-period-42708.html</link>
-      <guid isPermaLink="false">f8774124bb0da3c6</guid>
-      <pubDate>Tue, 08 Dec 2026 12:41:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google Ads updated the feature to dismiss recommendations in the advertiser console to let you specify (a) if you want to dismiss this recommendation or all current and future recommendations and (b) for how long you want to dismiss those recommendations. This was spotted by Jordan Fry on X and Jason Duke who sent me…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-dismiss-recommendations-time-period-42708.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads Suggested Reporting Columns</title>
-      <link>https://www.seroundtable.com/google-ads-suggested-columns-42693.html</link>
-      <guid isPermaLink="false">75b43e119d6a528e</guid>
-      <pubDate>Tue, 08 Dec 2026 12:11:00 GMT</pubDate>
-      <category>Reporting or measurement</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Reporting or measurement · Impact: Low</p><p>Google Ads is now testing showing &quot;suggested&quot; columns within reporting on the Account, Campaign, Ad Group or Ad reporting levels. You may see Google label a column attribute as &quot;suggested&quot; when you click into the various metrics you can view in the Google Ads advertiser console. This was spotted by Thomas Eccel who…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-suggested-columns-42693.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Nielsen splits in four as Google hires to bring ads into the Gemini app</title>
-      <link>https://ppc.land/nielsen-splits-in-four-as-google-hires-to-bring-ads-into-the-gemini-app/</link>
-      <guid isPermaLink="false">307b562250043487</guid>
-      <pubDate>Tue, 08 Dec 2026 06:20:29 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Nielsen split into four units, Google posted a job to put ads in Gemini, DoorDash&amp;#x27;s breach hit 273.9m emails and The New York Times agreed to buy Letterboxd. PPC Land is now also on WhatsApp, with a new PPC Land channel carrying its stories. WhatsApp channels are muted by default, so open the PPC Land channel and…</p><p>Source: <a href="https://ppc.land/nielsen-splits-in-four-as-google-hires-to-bring-ads-into-the-gemini-app/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

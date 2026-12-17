@@ -5,7 +5,7 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:04:43 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:53:25 GMT</lastBuildDate>
     <item>
       <title>[Google Ads] Google warns Merchant Center edits to WooCommerce products may be overwritten</title>
       <link>https://ppc.land/google-warns-merchant-center-edits-to-woocommerce-products-may-be-overwritten/</link>
@@ -55,6 +55,14 @@
       <description><![CDATA[<p><strong>Meta Ads</strong> · API or developer · Impact: Medium</p><p>Starting today, we’re connecting the benefits of the Marketing API to Social Technologies MCP . This newly released integration lets you ask your AI coding agent to troubleshoot Marketing API specific rate limiting and monitor API usage against quota. When Marketing API requests start failing or slow down, Meta Social…</p><p>Source: <a href="https://developers.facebook.com/blog/post/2026/12/16/troubleshoot-marketing-api-social-technologies-mcp/">Meta for Developers Blog</a></p>]]></description>
     </item>
     <item>
+      <title>[Google Ads] Drive more ROI in 2027 with December’s Google Marketing Platform Drop</title>
+      <link>https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/</link>
+      <guid isPermaLink="false">158fcaa7e2494e56</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Medium</p><p>In 2026, we released new Google Marketing Platform features and updates to help advertisers simplify workflows, expand their reach, and drive more ROI. Marketers can maximize the value of next year’s campaigns with some of 2026’s most impactful launches:</p><p>Source: <a href="https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/">Google Marketing Platform Blog</a></p>]]></description>
+    </item>
+    <item>
       <title>[Google Ads] Google Ads Can Use Callouts, Site Names Or URLs As RSA Headlines</title>
       <link>https://www.seroundtable.com/google-ads-callouts-site-names-urls-42775.html</link>
       <guid isPermaLink="false">46ce2d342c80323c</guid>
@@ -69,6 +77,14 @@
       <pubDate>Wed, 16 Dec 2026 12:31:00 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google Merchant Center has added a new Short titles feature that uses AI to make your provided titles fit other formats. &quot;Google can automatically add short titles to help improve your performance on visual surfaces like YouTube and Discover, where longer titles often get cut off,&quot; Google wrote. Yash Mandlesha posted…</p><p>Source: <a href="https://www.seroundtable.com/google-merchant-center-auto-short-titles-feature-42771.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Meta Ads] Tell Your Story With New Muse Image and Video Features</title>
+      <link>https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/</link>
+      <guid isPermaLink="false">1347dd0f53a7a1ac</guid>
+      <pubDate>Wed, 16 Dec 2026 10:00:38 GMT</pubDate>
+      <category>New feature</category>
+      <description><![CDATA[<p><strong>Meta Ads</strong> · New feature · Impact: Medium</p><p>Today, we’re introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2, our most capable models for creating and editing video and images. You set the creative direction and Muse works as a creative partner, using advanced tools to help you create and edit. Describe what you want to create,…</p><p>Source: <a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/">Meta Newsroom</a></p>]]></description>
     </item>
     <item>
       <title>[Google Ads] Google puts checkout inside US YouTube ads, on phones and TVs</title>
@@ -389,22 +405,6 @@
       <pubDate>Tue, 08 Dec 2026 06:20:29 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Nielsen split into four units, Google posted a job to put ads in Gemini, DoorDash&amp;#x27;s breach hit 273.9m emails and The New York Times agreed to buy Letterboxd. PPC Land is now also on WhatsApp, with a new PPC Land channel carrying its stories. WhatsApp channels are muted by default, so open the PPC Land channel and…</p><p>Source: <a href="https://ppc.land/nielsen-splits-in-four-as-google-hires-to-bring-ads-into-the-gemini-app/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Merchant Center&amp;#x27;s Promotions report loses sale price clicks to new scorecard</title>
-      <link>https://ppc.land/merchant-centers-promotions-report-loses-sale-price-clicks-to-new-scorecard/</link>
-      <guid isPermaLink="false">05fe5e7a032a358e</guid>
-      <pubDate>Mon, 07 Dec 2026 20:56:09 GMT</pubDate>
-      <category>Reporting or measurement</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Reporting or measurement · Impact: Low</p><p>Five click metrics now top Analytics &gt; Pricing for retailers, automated discounts included. Promotions totals may shift. Will older click data be restated too? Google today moved the clicks generated by sale prices and price drops out of the Promotions report in Merchant Center and into a new pricing scorecard, a…</p><p>Source: <a href="https://ppc.land/merchant-centers-promotions-report-loses-sale-price-clicks-to-new-scorecard/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Unified Pricing View In Google Merchant Center</title>
-      <link>https://www.seroundtable.com/google-merchant-center-unified-pricing-view-42706.html</link>
-      <guid isPermaLink="false">998711d047203d34</guid>
-      <pubDate>Mon, 07 Dec 2026 20:22:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google Merchant Center is rolling out a new Unified Pricing View that shows you a centralized dashboard pricing strategy across Google. Google said this allows &quot;you to evaluate your overall pricing impact at a glance without having to switch between multiple reports.&quot; This also includes a new Unified pricing…</p><p>Source: <a href="https://www.seroundtable.com/google-merchant-center-unified-pricing-view-42706.html">Search Engine Roundtable</a></p>]]></description>
     </item>
   </channel>
 </rss>

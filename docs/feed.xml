@@ -5,7 +5,15 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:07:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:06:02 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google Merchant Center Shipping Advanced Cost Table Increased</title>
+      <link>https://www.seroundtable.com/google-merchant-center-shipping-advanced-cost-table-increases-42699.html</link>
+      <guid isPermaLink="false">4ff1a5cd00bb1ef1</guid>
+      <pubDate>Thu, 17 Dec 2026 12:31:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google Merchant Center increased its advanced cost table from 25 rows and 10 columns to 50 rows and 50 columns. You can use an &quot;Advanced cost table&quot; to calculate shipping costs based on multiple factors, such as price, weight, destination, and number of items, Google explains. This was documented in this help document…</p><p>Source: <a href="https://www.seroundtable.com/google-merchant-center-shipping-advanced-cost-table-increases-42699.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google puts ads inside its AI search answers in Brazil and Mexico</title>
       <link>https://ppc.land/google-puts-ads-inside-its-ai-search-answers-in-brazil-and-mexico/</link>
@@ -397,14 +405,6 @@
       <pubDate>Tue, 08 Dec 2026 20:15:00 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google is &quot;reinventing the advertising experience&quot; within Google Search as it reinvests in the search experience, said Nick Fox, Senior Vice President of Knowledge &amp; Information at Google. Fox said this in an interview with Andrew Nusca, Editorial Director, Brainstorm at Fortune Magazine. The interview covered these…</p><p>Source: <a href="https://www.seroundtable.com/google-reinventing-search-ads-42720.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.</title>
-      <link>https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/</link>
-      <guid isPermaLink="false">04cd69e36341112a</guid>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
-      <category>Reporting or measurement</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Reporting or measurement · Impact: Medium</p><p>Before you lock your 2027 plan, know what actually worked in 2026, and why. Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities — a year end review partner that helps uncover clear learnings and insights. For example you could say, &quot;Show me 2026 revenue by month and…</p><p>Source: <a href="https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/">Google Ads &amp; Commerce Blog</a></p>]]></description>
     </item>
   </channel>
 </rss>

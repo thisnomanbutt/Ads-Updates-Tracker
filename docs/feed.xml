@@ -5,7 +5,63 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:06:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:24:51 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google Ad Manager gives codeless ad units AdSense&amp;#x27;s name: Auto ads</title>
+      <link>https://ppc.land/google-ad-manager-gives-codeless-ad-units-adsenses-name-auto-ads/</link>
+      <guid isPermaLink="false">fa81e9cd8f124f72</guid>
+      <pubDate>Thu, 17 Dec 2026 23:31:19 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Publishers&amp;#x27; interstitial, anchor and desktop side rail ads now sit on one Inventory page, geography capped at region. What carried over from the old toggle? Google has renamed the codeless ad units in Google Ad Manager as Auto ads and moved their settings out of individual ad units onto a page of their own. The…</p><p>Source: <a href="https://ppc.land/google-ad-manager-gives-codeless-ad-units-adsenses-name-auto-ads/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] After four years of requests, Google lets code set Ad Manager price floors</title>
+      <link>https://ppc.land/after-four-years-of-requests-google-lets-code-set-ad-manager-price-floors/</link>
+      <guid isPermaLink="false">177e4b1677cfe13f</guid>
+      <pubDate>Thu, 17 Dec 2026 23:29:44 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Seven methods let publishers&amp;#x27; software create rules, switch them on or off in bulk and price single bidders, but none deletes. Who gains from floors in code? Publishers that sell advertising through Google Ad Manager can now create, read and change their pricing rules through software instead of the Ad Manager…</p><p>Source: <a href="https://ppc.land/after-four-years-of-requests-google-lets-code-set-ad-manager-price-floors/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ad Manager scores lookalike ads to help publishers block them</title>
+      <link>https://ppc.land/google-ad-manager-scores-lookalike-ads-to-help-publishers-block-them/</link>
+      <guid isPermaLink="false">26b3599b91126a95</guid>
+      <pubDate>Thu, 17 Dec 2026 23:27:46 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Publishers uploading an ad image to the Ad Review Center now see a &quot;Most visually similar&quot; score order the results. How much better is it? Google has not said. Google has changed the way publishers hunt down lookalike ads in Google Ad Manager. According to the Ad Manager release notes dated December 14, 2026 ,…</p><p>Source: <a href="https://ppc.land/google-ad-manager-scores-lookalike-ads-to-help-publishers-block-them/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ad Manager&amp;#x27;s Audience menu returns to Inventory after a 60-day overlap</title>
+      <link>https://ppc.land/google-ad-managers-audience-menu-returns-to-inventory-after-a-60-day-overlap/</link>
+      <guid isPermaLink="false">0993acae5a039d4c</guid>
+      <pubDate>Thu, 17 Dec 2026 23:26:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Publishers building Ad Manager 360 segments will find them under Inventory, then Audience. Google sets no start date, and its help pages disagree on the path. Google Ad Manager is moving the Audience section of its side navigation out of the Signals tab and into the Inventory tab, according to an entry in the &quot;Coming…</p><p>Source: <a href="https://ppc.land/google-ad-managers-audience-menu-returns-to-inventory-after-a-60-day-overlap/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ad Manager reports now keep rows with a 0% click-through rate</title>
+      <link>https://ppc.land/google-ad-manager-reports-now-keep-rows-with-a-0-click-through-rate/</link>
+      <guid isPermaLink="false">4dc0ff9aec68b81a</guid>
+      <pubDate>Thu, 17 Dec 2026 23:24:24 GMT</pubDate>
+      <category>Reporting or measurement</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Reporting or measurement · Impact: Low</p><p>Rows with impressions but no clicks now count toward publishers&amp;#x27; report totals, per the December 14 notes. Google has not said whether older reports change. Google Ad Manager reports now keep the rows that record impressions without a single click. According to the platform's release notes dated December 14, 2026…</p><p>Source: <a href="https://ppc.land/google-ad-manager-reports-now-keep-rows-with-a-0-click-through-rate/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Meta Ads] Meta says Cyber 5 purchases cost advertisers 13% less than in October</title>
+      <link>https://ppc.land/meta-says-cyber-5-purchases-cost-advertisers-13-less-than-in-october/</link>
+      <guid isPermaLink="false">153ef12ab61cfcce</guid>
+      <pubDate>Thu, 17 Dec 2026 23:08:38 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>Median CPMs rose 36% and conversion rates 49% for purchase-optimized advertisers. A Pixel change landed in between, so how much of the saving was real demand? Meta on December 16, 2026 published its own read-out of the five-day Thanksgiving-to-Cyber Monday stretch, reporting that the median advertiser's cost per…</p><p>Source: <a href="https://ppc.land/meta-says-cyber-5-purchases-cost-advertisers-13-less-than-in-october/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ad Manager drops blackout days from campaign progress scores</title>
+      <link>https://ppc.land/google-ad-manager-drops-blackout-days-from-campaign-progress-scores/</link>
+      <guid isPermaLink="false">a9a66ec594479e29</guid>
+      <pubDate>Thu, 17 Dec 2026 23:04:30 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Frontloaded line items are now judged against a frontloaded schedule, not a flat line, and codeless ad units become Auto ads. Which campaigns now look behind? Google has changed the arithmetic behind the single figure that publishers' ad operations teams use to decide whether a campaign sold through Google Ad Manager…</p><p>Source: <a href="https://ppc.land/google-ad-manager-drops-blackout-days-from-campaign-progress-scores/">PPC Land</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google Merchant Center Shipping Advanced Cost Table Increased</title>
       <link>https://www.seroundtable.com/google-merchant-center-shipping-advanced-cost-table-increases-42699.html</link>
@@ -349,62 +405,6 @@
       <pubDate>Wed, 09 Dec 2026 19:51:44 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Vivienda ranks third overall behind two sporting events, with pensions fifth and Pedro Sánchez eighth. Fifteen lists record the year. What do they leave out? Google today published its Year in Search 2026 lists for Spain, and after sport, the country's fastest-rising search concerned the roof over its head. &quot;Vivienda&quot;,…</p><p>Source: <a href="https://ppc.land/housing-and-evictions-top-spains-2026-google-events-list/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Both] Czechs asked Google how to do keyword analysis in 2026</title>
-      <link>https://ppc.land/czechs-asked-google-how-to-do-keyword-analysis-in-2026/</link>
-      <guid isPermaLink="false">23767789168c0947</guid>
-      <pubDate>Wed, 09 Dec 2026 17:16:01 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Both</strong> · Feature update · Impact: Low</p><p>Olympic ice hockey led the main list and old-age pensions came second, while website traffic and Instagram followers joined the how-to questions. What else? Google today published its Year in Search 2026 lists for Czechia, and three of the country's ten fastest-rising &quot;how to&quot; questions concern online marketing. Czechs…</p><p>Source: <a href="https://ppc.land/czechs-asked-google-how-to-do-keyword-analysis-in-2026/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Analytics gives offline conversions a channel of their own</title>
-      <link>https://ppc.land/google-analytics-gives-offline-conversions-a-channel-of-their-own/</link>
-      <guid isPermaLink="false">e9afd690b74fbb04</guid>
-      <pubDate>Wed, 09 Dec 2026 15:16:05 GMT</pubDate>
-      <category>Reporting or measurement</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Reporting or measurement · Impact: Low</p><p>Offline uploads with no live session fall under unassigned imported from December 7, even with a GCLID attached. What does Analytics now credit to paid search? Google Analytics has created a separate traffic classification for conversions that businesses upload from their own systems rather than collect on a website. A…</p><p>Source: <a href="https://ppc.land/google-analytics-gives-offline-conversions-a-channel-of-their-own/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Shopping Ads With AI Label</title>
-      <link>https://www.seroundtable.com/google-shopping-ads-ai-label-42711.html</link>
-      <guid isPermaLink="false">efaf1a4bf78bfee7</guid>
-      <pubDate>Wed, 09 Dec 2026 12:31:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>We've covered AI labels within Google Ads many times , but here is a version of the AI disclosure label on Google Shopping Ads. This just has a circle with an i next to the AI text as the label in the Shopping Ads carousel in Google Search. This one was posted by Arpan Banerjee on LinkedIn , here is his screenshot:…</p><p>Source: <a href="https://www.seroundtable.com/google-shopping-ads-ai-label-42711.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google gives Ad Manager publishers until March 2028 to move off its old API</title>
-      <link>https://ppc.land/google-gives-ad-manager-publishers-until-march-2028-to-move-off-its-old-api/</link>
-      <guid isPermaLink="false">59e773a4f80ec579</guid>
-      <pubDate>Wed, 09 Dec 2026 10:25:10 GMT</pubDate>
-      <category>API or developer</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · API or developer · Impact: Low</p><p>New publisher integrations are locked out of the old API from February 1, 2027, and v202608 is its final version. What must change in code already running? On December 8, 2026, Google declared its REST-based Google Ad Manager API generally available and, in the same announcement, deprecated the older Ad Manager SOAP…</p><p>Source: <a href="https://ppc.land/google-gives-ad-manager-publishers-until-march-2028-to-move-off-its-old-api/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google edited its ad targeting rulebook six times in under a year</title>
-      <link>https://ppc.land/google-edited-its-ad-targeting-rulebook-six-times-in-under-a-year/</link>
-      <guid isPermaLink="false">429d48b16ea53b41</guid>
-      <pubDate>Wed, 09 Dec 2026 07:55:29 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Custom segments reached restricted Display ads, alcohol won YouTube personalization and Indian rummy apps lost it. Which audiences still work for sensitive ads? Google posted six notices about its Personalized advertising policy for Google Ads between November 25, 2025 and November 11, 2026, starting with a December…</p><p>Source: <a href="https://ppc.land/google-edited-its-ad-targeting-rulebook-six-times-in-under-a-year/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads lets advertisers snooze recommendations until a date they pick</title>
-      <link>https://ppc.land/google-ads-lets-advertisers-snooze-recommendations-until-a-date-they-pick/</link>
-      <guid isPermaLink="false">51031eda5b2d7508</guid>
-      <pubDate>Tue, 08 Dec 2026 21:18:23 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Advertisers turning down a suggestion now pick 7 days, 30 days, 60 days, 6 months or a custom end date. Google&amp;#x27;s help page still describes only 30 or 60 days. Google Ads has changed what happens when an advertiser turns down one of its automated suggestions. The dismiss option in the Google Ads interface now asks…</p><p>Source: <a href="https://ppc.land/google-ads-lets-advertisers-snooze-recommendations-until-a-date-they-pick/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Nick Fox: Google Is Reinventing Its Search Ads Experience</title>
-      <link>https://www.seroundtable.com/google-reinventing-search-ads-42720.html</link>
-      <guid isPermaLink="false">fc57b9a1233ae38d</guid>
-      <pubDate>Tue, 08 Dec 2026 20:15:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google is &quot;reinventing the advertising experience&quot; within Google Search as it reinvests in the search experience, said Nick Fox, Senior Vice President of Knowledge &amp; Information at Google. Fox said this in an interview with Andrew Nusca, Editorial Director, Brainstorm at Fortune Magazine. The interview covered these…</p><p>Source: <a href="https://www.seroundtable.com/google-reinventing-search-ads-42720.html">Search Engine Roundtable</a></p>]]></description>
     </item>
   </channel>
 </rss>

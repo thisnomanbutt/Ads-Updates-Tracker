@@ -1,8 +1,31 @@
 {
-  "updatedAt": "2026-12-19T12:10:34.263Z",
+  "updatedAt": "2026-12-20T21:37:34.010Z",
   "model": null,
-  "count": 468,
+  "count": 469,
   "items": [
+    {
+      "id": "efb7423d65e394f3",
+      "title": "Google&#x27;s ad budget model left part of the budget unspent until November",
+      "link": "https://ppc.land/googles-ad-budget-model-left-part-of-the-budget-unspent-until-november/",
+      "published": "2026-12-20T21:22:28.000Z",
+      "fetchedAt": "2026-12-20T21:37:34.010Z",
+      "sourceId": "ppc-land",
+      "sourceName": "PPC Land",
+      "sourceType": "press",
+      "platform": "Google Ads",
+      "category": "Feature update",
+      "impact": "Low",
+      "headline": "Google&#x27;s ad budget model left part of the budget unspent until November",
+      "summary": "Meridian 2.2 cut peak GPU memory 46% and added a guard against negative baselines. Google&#x27;s recap came a day before 2.3.0, with figures its changelog lacks. Google on December 17, 2026 published a recap of Meridian versions 2.0 to 2.2 on its Advertising and Measurement Developer Blog, covering three months of…",
+      "excerpt": "Meridian 2.2 cut peak GPU memory 46% and added a guard against negative baselines. Google&#x27;s recap came a day before 2.3.0, with figures its changelog lacks. Google on December 17, 2026 published a recap of Meridian versions 2.0 to 2.2 on its Advertising and Measurement Developer Blog, covering three months of releases to its open-source budget model that had not been written up on the blog when they shipped. The post, by Jeff Li of the Advertising and Measurement Developer Relations team, groups the work from September to November into four themes: geo experiments, brand measurement, speed, and guardrails against implausible results. It went up one day before Google's separate post on version 2.3.0, which PPC Land covered on December 18. Read beside the project changelog on GitHub , the recap fills in performance figures the release notes never stated - and the release notes, in turn, record fixes the recap leaves out. Google published a summary of what changed in its free ad budget model, Meridian, between September and November 2026, ahead of the newer 2.3.0 release. The summary matters to the agencies, brands and measurement firms that run Meridian, because some of those…",
+      "whatChanged": "",
+      "whyItMatters": "",
+      "action": "",
+      "products": [],
+      "effectiveDate": "",
+      "followUp": false,
+      "aiSummary": false
+    },
     {
       "id": "ee1a89d0e6dadff2",
       "title": "Google Shopping portfolios inherit lower ROAS targets from January 18",

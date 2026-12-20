@@ -5,7 +5,15 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:10:34 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:37:34 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google&amp;#x27;s ad budget model left part of the budget unspent until November</title>
+      <link>https://ppc.land/googles-ad-budget-model-left-part-of-the-budget-unspent-until-november/</link>
+      <guid isPermaLink="false">efb7423d65e394f3</guid>
+      <pubDate>Sun, 20 Dec 2026 21:22:28 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Meridian 2.2 cut peak GPU memory 46% and added a guard against negative baselines. Google&amp;#x27;s recap came a day before 2.3.0, with figures its changelog lacks. Google on December 17, 2026 published a recap of Meridian versions 2.0 to 2.2 on its Advertising and Measurement Developer Blog, covering three months of…</p><p>Source: <a href="https://ppc.land/googles-ad-budget-model-left-part-of-the-budget-unspent-until-november/">PPC Land</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google Shopping portfolios inherit lower ROAS targets from January 18</title>
       <link>https://ppc.land/google-shopping-portfolios-inherit-lower-roas-targets-from-january-18/</link>
@@ -397,14 +405,6 @@
       <pubDate>Fri, 11 Dec 2026 07:26:32 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Spotify cut 400 jobs and merged its ad teams, YouTube added checkout inside ads, Germany&amp;#x27;s cartel office flagged AI shopping agents and the ICO set final rules. PPC Land is now also on WhatsApp, with a new PPC Land channel carrying its stories. WhatsApp channels are muted by default, so open the PPC Land channel…</p><p>Source: <a href="https://ppc.land/spotify-cuts-400-jobs-as-youtube-lets-viewers-buy-straight-from-its-ads/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google cuts spelling rules from its YouTube ad page but still enforces them</title>
-      <link>https://ppc.land/google-cuts-spelling-rules-from-its-youtube-ad-page-but-still-enforces-them/</link>
-      <guid isPermaLink="false">6a4f13741541daee</guid>
-      <pubDate>Thu, 10 Dec 2026 22:50:35 GMT</pubDate>
-      <category>Policy or compliance</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Policy or compliance · Impact: Low</p><p>Spelling and blurred-image examples left the YouTube and Discover ad page by December 5, four days after notice. The standards still apply; where are they now? Google has removed the &quot;Quality checks&quot; section from its YouTube and Discover Feed ad requirements , carrying out a deletion it announced in a policy notice…</p><p>Source: <a href="https://ppc.land/google-cuts-spelling-rules-from-its-youtube-ad-page-but-still-enforces-them/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

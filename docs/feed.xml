@@ -5,7 +5,47 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:02:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:08:06 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google Ads deletes &amp;quot;always&amp;quot; from its promise on canceled accounts</title>
+      <link>https://ppc.land/google-ads-deletes-always-from-its-promise-on-canceled-accounts/</link>
+      <guid isPermaLink="false">2b1fb317eff25fa5</guid>
+      <pubDate>Tue, 22 Dec 2026 20:53:30 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Accounts with no spend for 15 months are canceled automatically. Google&amp;#x27;s help pages now warn that some may never be reopened, and give no cutoff for the wait. Google has removed a sentence from its Google Ads help center that told advertisers they would &quot;always&quot; be able to reactivate a canceled account, according…</p><p>Source: <a href="https://ppc.land/google-ads-deletes-always-from-its-promise-on-canceled-accounts/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads will call a brand search &amp;quot;new&amp;quot; again after 53 days</title>
+      <link>https://ppc.land/google-ads-will-call-a-brand-search-new-again-after-53-days/</link>
+      <guid isPermaLink="false">db52bf9ff992c279</guid>
+      <pubDate>Tue, 22 Dec 2026 20:51:14 GMT</pubDate>
+      <category>New feature</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · New feature · Impact: Low</p><p>YouTube and Demand Gen buyers on Google&amp;#x27;s allowlist get a column for first-time brand searches. The same person can qualify twice, so what does &quot;new&quot; measure? Google Ads has a column that counts only the &quot;new&quot; searches for a brand made by people who viewed its YouTube or Demand Gen ads, according to a Google Ads…</p><p>Source: <a href="https://ppc.land/google-ads-will-call-a-brand-search-new-again-after-53-days/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] The line under a Google ad can now be promoted to headline</title>
+      <link>https://ppc.land/the-line-under-a-google-ad-can-now-be-promoted-to-headline/</link>
+      <guid isPermaLink="false">a97187ea49611a62</guid>
+      <pubDate>Tue, 22 Dec 2026 20:36:56 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Search advertisers who never wrote a callout may still find one in Headline 1, 2 or 3, lifted from their own landing page. Who decides, and what keeps it out? Google's automated callouts, the short selling points its systems lift from an advertiser's landing page, can now appear as the headline of a search ad.…</p><p>Source: <a href="https://ppc.land/the-line-under-a-google-ad-can-now-be-promoted-to-headline/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google puts five Southeast Asian countries on its medicine ad list</title>
+      <link>https://ppc.land/google-puts-five-southeast-asian-countries-on-its-medicine-ad-list/</link>
+      <guid isPermaLink="false">6ce069db348f42e6</guid>
+      <pubDate>Tue, 22 Dec 2026 20:35:30 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Drug makers now have 33 approved locations for over-the-counter ads, up from 28. Certification still applies, and Vietnam adds a test. What about Shopping? Google has added Indonesia, Malaysia, Singapore, Thailand and Vietnam to the list of places where drug makers may advertise medicines sold without a prescription,…</p><p>Source: <a href="https://ppc.land/google-puts-five-southeast-asian-countries-on-its-medicine-ad-list/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads lets advertisers bin its AI-written copy in bulk</title>
+      <link>https://ppc.land/google-ads-lets-advertisers-bin-its-ai-written-copy-in-bulk/</link>
+      <guid isPermaLink="false">4cc88c2c297dfbf7</guid>
+      <pubDate>Tue, 22 Dec 2026 20:14:56 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Four steps clear unwanted text from several Search and Performance Max campaigns at once. Another Google help page still says that can&amp;#x27;t be done. Who is right? Google Ads has published instructions for removing the ad assets its own AI creates from several campaigns at once, using the Associations report,…</p><p>Source: <a href="https://ppc.land/google-ads-lets-advertisers-bin-its-ai-written-copy-in-bulk/">PPC Land</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google Ads Bringing Negative Keyword Lists To PMax Pay-Per-Lead Goals</title>
       <link>https://www.seroundtable.com/google-ads-pmax-pay-per-lead-goals-negative-keywords-42816.html</link>
@@ -365,46 +405,6 @@
       <pubDate>Tue, 15 Dec 2026 12:41:00 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google made some really large updates to the Connect Merchant Center to a third-party app help documentation . Previously, it was called Link Merchant Center and third-party application , and it changed from a relatively simple guide to linking third-party applications to a more comprehensive guide covering connecting,…</p><p>Source: <a href="https://www.seroundtable.com/google-updates-connect-merchant-center-42758.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Both] Meta opts to pay Australia&amp;#x27;s news levy as half of ChatGPT&amp;#x27;s advertisers leave</title>
-      <link>https://ppc.land/meta-opts-to-pay-australias-news-levy-as-half-of-chatgpts-advertisers-leave/</link>
-      <guid isPermaLink="false">2d9ef6b54e0fe1fc</guid>
-      <pubDate>Tue, 15 Dec 2026 09:03:27 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Both</strong> · Feature update · Impact: Low</p><p>Meta chose Australia&amp;#x27;s 2.75% news levy over publisher deals, half of ChatGPT&amp;#x27;s advertisers left within a month and Google tightened shopping and health rules. PPC Land is now also on WhatsApp, with a new PPC Land channel carrying its stories. WhatsApp channels are muted by default, so open the PPC Land…</p><p>Source: <a href="https://ppc.land/meta-opts-to-pay-australias-news-levy-as-half-of-chatgpts-advertisers-leave/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Meta Ads] Meta moves the memory behind its ad rankings onto local disks</title>
-      <link>https://ppc.land/meta-moves-the-memory-behind-its-ad-rankings-onto-local-disks/</link>
-      <guid isPermaLink="false">2db5563486b4c572</guid>
-      <pubDate>Tue, 15 Dec 2026 03:54:56 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>Hundreds of live pipelines feeding ad ranking switched storage under a 2% hourly mismatch limit. Next on Meta&amp;#x27;s list: a shared framework for future migrations. On December 14, 2026, Meta explained how it moved the real-time data pipelines behind its ads ranking system off a shared remote database and onto the…</p><p>Source: <a href="https://ppc.land/meta-moves-the-memory-behind-its-ad-rankings-onto-local-disks/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Merchant Center To Turn On Automatic Image Improvements</title>
-      <link>https://www.seroundtable.com/google-merchant-center-automatic-image-improvements-42761.html</link>
-      <guid isPermaLink="false">9daf84b5ef281ec8</guid>
-      <pubDate>Tue, 15 Dec 2026 00:20:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google is notifying some Merchant Center merchants that it will enable automatic image improvements for eligible low-resolution images starting January 14, 2027. The email said, &quot;To help keep your products approved, automatic image improvements will turn on for your account on January 14, 2027. Google will attempt to…</p><p>Source: <a href="https://www.seroundtable.com/google-merchant-center-automatic-image-improvements-42761.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads To Update Healthcare &amp; Medical Advertising Policies For 2027</title>
-      <link>https://www.seroundtable.com/google-ads-updates-healthcare-policy-42760.html</link>
-      <guid isPermaLink="false">7e39879dea5f94c5</guid>
-      <pubDate>Mon, 14 Dec 2026 23:15:00 GMT</pubDate>
-      <category>Policy or compliance</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Policy or compliance · Impact: Low</p><p>Google is clarifying its advertising rules for over-the-counter (OTC) medications, pharmaceutical advertisers, and online pharmacies. As a result, Google will update its healthcare and medicines policy in January 2027. Google notified advertisers of this change today with an email that says, &quot;In January 2027, the…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-updates-healthcare-policy-42760.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Meta Ads] Value Rules for Placements Update When Lowering Bids</title>
-      <link>https://www.jonloomer.com/qvt/value-rules-placements-lowering-bids/</link>
-      <guid isPermaLink="false">d70eb32605e5b1fd</guid>
-      <pubDate>Mon, 14 Dec 2026 14:30:01 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>Your value rules for placements are changing. It’s debatable how big this change is, and I’ll address it at the bottom. But some advertisers will not like this update. Let’s take a closer look… What Is Changing As you know, the ability to remove placements from the ad set is going away . This change applies to Sales,…</p><p>Source: <a href="https://www.jonloomer.com/qvt/value-rules-placements-lowering-bids/">Jon Loomer Digital</a></p>]]></description>
     </item>
   </channel>
 </rss>

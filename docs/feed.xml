@@ -5,7 +5,55 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:37:01 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:02:44 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google Ads Bringing Negative Keyword Lists To PMax Pay-Per-Lead Goals</title>
+      <link>https://www.seroundtable.com/google-ads-pmax-pay-per-lead-goals-negative-keywords-42816.html</link>
+      <guid isPermaLink="false">0fc8204f57331cbc</guid>
+      <pubDate>Tue, 22 Dec 2026 12:51:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google Ads may be bringing negative keyword lists on the account level to Performance Max for pay-per-lead goals. Ginny Marvin, the Google Ads Liaison, confirmed this with us on X , saying, &quot;we are exploring negative keyword lists applied at the account level.&quot; Ginny Marving wrote, &quot;Performance Max for pay-per-lead…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-pmax-pay-per-lead-goals-negative-keywords-42816.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] WSJ: Google Is Testing New Ad Formats In AI Search Including AI-Answer Ads</title>
+      <link>https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html</link>
+      <guid isPermaLink="false">3ef7a2a337422512</guid>
+      <pubDate>Tue, 22 Dec 2026 12:31:00 GMT</pubDate>
+      <category>New feature</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · New feature · Impact: Low</p><p>The Wall Street Journal reports that Google is testing changes to its AI ads to improve AI Overviews and AI Mode click-throughs. This includes experimenting with ad placement within an answer, according to documents the Journal has received. Google did say it is reinventing its search ads because of the monetization…</p><p>Source: <a href="https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Meta Ads] Match More Events to Your Customers: How Meta’s New Feature Works</title>
+      <link>https://www.jonloomer.com/match-more-events-to-your-customers/</link>
+      <guid isPermaLink="false">500603559f5d43c5</guid>
+      <pubDate>Tue, 22 Dec 2026 12:30:21 GMT</pubDate>
+      <category>New feature</category>
+      <description><![CDATA[<p><strong>Meta Ads</strong> · New feature · Impact: Low</p><p>Meta is giving advertisers a new way to match more conversion events to customers, which can help improve attribution and conversion reporting. The early response I’ve seen to this feature makes it clear that most advertisers don’t understand what this means or how improved matching can benefit them. I hope to explain…</p><p>Source: <a href="https://www.jonloomer.com/match-more-events-to-your-customers/">Jon Loomer Digital</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads Channel Prioritization &amp; Budget Controls Not Working?</title>
+      <link>https://www.seroundtable.com/google-ads-channel-prioritization-not-working-42810.html</link>
+      <guid isPermaLink="false">2838789d050d978e</guid>
+      <pubDate>Tue, 22 Dec 2026 12:21:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>The PPC community was super excited when Google launched channel prioritization feature and budget controls within Google Ads. It is supposed to help control where your ad budget goes and which Google Ads channels it goes to. But it might not work as you expect. Joey Bidner posted a screenshot on LinkedIn that showed…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-channel-prioritization-not-working-42810.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads - Lead Intent Scores</title>
+      <link>https://www.seroundtable.com/google-ads-lead-intent-scores-42819.html</link>
+      <guid isPermaLink="false">3d3645f5085b36b8</guid>
+      <pubDate>Tue, 22 Dec 2026 12:15:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google Ads is piloting something it calls Lead Intent Scores, it was announced a few months ago, but some how I missed it. Lead Intent Scores is a feature where Google AI signals to score incoming leads so your team can prioritize your best prospects. I suspect it is part of the Google Ads lead management feature . In…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-lead-intent-scores-42819.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Magnite flexes its fee ad by ad, a practice it faulted Google for</title>
+      <link>https://ppc.land/magnite-flexes-its-fee-ad-by-ad-a-practice-it-faulted-google-for/</link>
+      <guid isPermaLink="false">ee00346d4e1659e7</guid>
+      <pubDate>Tue, 22 Dec 2026 09:18:04 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Bids that just miss a publisher&amp;#x27;s minimum price can now clear, lifting fill rate 25% in a test. How far the fee can move on any one ad is still not stated. Magnite on December 21, 2026 said that varying its own fee from one ad impression to the next raised publisher net revenue by 21% and fill rate by 25% in a…</p><p>Source: <a href="https://ppc.land/magnite-flexes-its-fee-ad-by-ad-a-practice-it-faulted-google-for/">PPC Land</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google&amp;#x27;s retailer audiences come with a leash from January 18</title>
       <link>https://ppc.land/googles-retailer-audiences-come-with-a-leash-from-january-18/</link>
@@ -357,54 +405,6 @@
       <pubDate>Mon, 14 Dec 2026 14:30:01 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>Your value rules for placements are changing. It’s debatable how big this change is, and I’ll address it at the bottom. But some advertisers will not like this update. Let’s take a closer look… What Is Changing As you know, the ability to remove placements from the ad set is going away . This change applies to Sales,…</p><p>Source: <a href="https://www.jonloomer.com/qvt/value-rules-placements-lowering-bids/">Jon Loomer Digital</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads Manage Call Reporting Help Doc Updated</title>
-      <link>https://www.seroundtable.com/google-ads-manage-call-reporting-updated-42751.html</link>
-      <guid isPermaLink="false">a4f8a3662d2801ae</guid>
-      <pubDate>Mon, 14 Dec 2026 12:31:00 GMT</pubDate>
-      <category>Reporting or measurement</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Reporting or measurement · Impact: Low</p><p>Google Ads has updated its help documentation for manage call reporting for your campaigns shortly after I posted about the Google forwarding numbers (GFNs) issues . The update clarified bidding strategy guidance and Google forwarding number behavior. Google made two changes to this document, adding a lot more detail…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-manage-call-reporting-updated-42751.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Meta Ads] Meta loses final EU appeal against keyword trawl of its internal files</title>
-      <link>https://ppc.land/meta-loses-final-eu-appeal-against-keyword-trawl-of-its-internal-files/</link>
-      <guid isPermaLink="false">e1fa9fd66a8888ed</guid>
-      <pubDate>Sun, 13 Dec 2026 21:07:54 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>Firms in EU antitrust probes cannot void a keyword document demand because most hits prove irrelevant, the EU&amp;#x27;s top court ruled. What is left to challenge? Meta Platforms Ireland has lost its last appeal against two European Commission decisions from 2020 that ordered it to hand over internal documents found by…</p><p>Source: <a href="https://ppc.land/meta-loses-final-eu-appeal-against-keyword-trawl-of-its-internal-files/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads shows retailers what each brand spends, but not on what</title>
-      <link>https://ppc.land/google-ads-shows-retailers-what-each-brand-spends-but-not-on-what/</link>
-      <guid isPermaLink="false">bf1081964a11e4ce</guid>
-      <pubDate>Sun, 13 Dec 2026 20:34:58 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Allowlisted retailers and marketplaces get seven columns per brand, from cost to conversion value, but no campaign detail. Which data stays with the brands? Retailers and marketplaces that let brands advertise their products through Google Ads can now open a single screen showing how much each of those brands spends,…</p><p>Source: <a href="https://ppc.land/google-ads-shows-retailers-what-each-brand-spends-but-not-on-what/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google&amp;#x27;s DV360 API v5 exits beta with lookalike targeting for line items</title>
-      <link>https://ppc.land/googles-dv360-api-v5-exits-beta-with-lookalike-targeting-for-line-items/</link>
-      <guid isPermaLink="false">fee404121399e38d</guid>
-      <pubDate>Sun, 13 Dec 2026 20:29:59 GMT</pubDate>
-      <category>API or developer</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · API or developer · Impact: Low</p><p>From February 23, 2027, DV360 API users can exclude only categories Google marks allowed. Version 4 still has no end date. How long can v4 code keep running? Google on December 11, 2026 moved version 5 of the Display &amp; Video 360 API out of public beta and into general availability, according to the API's release notes…</p><p>Source: <a href="https://ppc.land/googles-dv360-api-v5-exits-beta-with-lookalike-targeting-for-line-items/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] TF1 bids €1.9bn for M6 as Google tests Search ads for people just browsing</title>
-      <link>https://ppc.land/tf1-bids-eur1-9bn-for-m6-as-google-tests-search-ads-for-people-just-browsing/</link>
-      <guid isPermaLink="false">ae5e59680eafdc77</guid>
-      <pubDate>Sun, 13 Dec 2026 06:54:52 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>TF1 offered €1.9bn for M6, Google piloted ads for exploratory searches, Getty lost its UK appeal against Stability AI and brands trimmed 2027 media budgets. PPC Land is now also on WhatsApp, with a new PPC Land channel carrying its stories. WhatsApp channels are muted by default, so open the PPC Land channel and tap…</p><p>Source: <a href="https://ppc.land/tf1-bids-eur1-9bn-for-m6-as-google-tests-search-ads-for-people-just-browsing/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Meta Ads] Meta&amp;#x27;s Muse leans on paid ads for 64% of downloads as growth slows</title>
-      <link>https://ppc.land/metas-muse-leans-on-paid-ads-for-64-of-downloads-as-growth-slows/</link>
-      <guid isPermaLink="false">9849aaf7bbb8882b</guid>
-      <pubDate>Sat, 12 Dec 2026 16:51:49 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>Some 41% of Meta&amp;#x27;s fourth-quarter ad spend has gone to Muse, up from 27% in September. Can 25 new markets, most of them in Europe, restart daily user growth? Meta's Muse, the AI agent app that shops, books and runs errands for its users, grew quickly in the US and Canada after its September launch, but growth in…</p><p>Source: <a href="https://ppc.land/metas-muse-leans-on-paid-ads-for-64-of-downloads-as-growth-slows/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

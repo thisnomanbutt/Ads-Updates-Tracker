@@ -5,7 +5,47 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:08:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:50:18 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google Ads Is Not Blocking AI Agents Yet</title>
+      <link>https://www.seroundtable.com/google-ads-ai-agents-block-42835.html</link>
+      <guid isPermaLink="false">17221a9356a96b05</guid>
+      <pubDate>Wed, 23 Dec 2026 12:51:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>For the past couple of weeks, rumors have circulated that Google Ads has blocked, or will block, AI agents, agentic browsers, and other automated AI methods used to run ad campaigns. It is not true, but Google did send out emails about these being prohibited for use with Google Ad Manager, Search Ads 360 and more…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-ai-agents-block-42835.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads Expands AI Campaign Translation Tool Languages</title>
+      <link>https://www.seroundtable.com/google-ads-expands-ai-campaign-translation-42840.html</link>
+      <guid isPermaLink="false">258902e78be20ef9</guid>
+      <pubDate>Wed, 23 Dec 2026 12:28:00 GMT</pubDate>
+      <category>New feature</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · New feature · Impact: Low</p><p>Google Ads has updated the AI campaign localization tool for Search campaigns help documentation with a ton of minor changes as well as expanding this tool to many more languages. In fact, Google even changed the words &quot;localization&quot; to &quot;translation&quot; throughout the whole document - it use to be named &quot; AI campaign…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-expands-ai-campaign-translation-42840.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads: Canceled Accounts May Not Be Able To Be Reactivated</title>
+      <link>https://www.seroundtable.com/google-ads-canceled-accounts-may-not-be-able-to-be-reactivated-42815.html</link>
+      <guid isPermaLink="false">fc84af4c418f0cb4</guid>
+      <pubDate>Wed, 23 Dec 2026 12:21:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google updated its ads documentation to add a line stating that if your Google Ads account was canceled for an extended period, Google may be unable to reactivate it. Google wrote, &quot;If your account remains canceled for an extended period of time, you may not have the option to reactivate the account.&quot; I spotted this…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-canceled-accounts-may-not-be-able-to-be-reactivated-42815.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads On How To Remove Google AI-Generated Assets</title>
+      <link>https://www.seroundtable.com/google-ads-removing-ai-generated-assets-42811.html</link>
+      <guid isPermaLink="false">82f9ced6af63c259</guid>
+      <pubDate>Wed, 23 Dec 2026 12:11:00 GMT</pubDate>
+      <category>Deprecation or removal</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Deprecation or removal · Impact: Low</p><p>Google Ads has a new help document on how to remove Google AI-generated assets. The document says that you can remove Google AI-generated assets from multiple campaigns directly in the &quot;Associations&quot; report within Google Ads. This is to &quot;make managing your campaign in Google Ads easier,&quot; Google wrote. This feature lets…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-removing-ai-generated-assets-42811.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google bars AI agents from DV360 as it tests ads inside its AI answers</title>
+      <link>https://ppc.land/google-bars-ai-agents-from-dv360-as-it-tests-ads-inside-its-ai-answers/</link>
+      <guid isPermaLink="false">448ba0b23d3e29e6</guid>
+      <pubDate>Wed, 23 Dec 2026 07:38:21 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google will ban unauthorised AI agents from DV360 in January while testing ads inside its AI answers, as Wise Music sues Anthropic and Suno for up to $875m. Tuesday, December 22, 2026 was a day about who is allowed inside the machine. Google told advertisers that AI agents may no longer log in to Display &amp; Video 360…</p><p>Source: <a href="https://ppc.land/google-bars-ai-agents-from-dv360-as-it-tests-ads-inside-its-ai-answers/">PPC Land</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google Ads deletes &amp;quot;always&amp;quot; from its promise on canceled accounts</title>
       <link>https://ppc.land/google-ads-deletes-always-from-its-promise-on-canceled-accounts/</link>
@@ -365,46 +405,6 @@
       <pubDate>Wed, 16 Dec 2026 12:41:00 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google has updated its responsive search ads help documentation to note that up to one callout, site name, or domain URL can now serve as a headline. Google AI may even move that asset from the headline position to the beginning of your description if it predicts better performance. The addition is found under the…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-callouts-site-names-urls-42775.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Merchant Center AI-Generated Short Titles Feature</title>
-      <link>https://www.seroundtable.com/google-merchant-center-auto-short-titles-feature-42771.html</link>
-      <guid isPermaLink="false">ab05af7dc8e96ddd</guid>
-      <pubDate>Wed, 16 Dec 2026 12:31:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google Merchant Center has added a new Short titles feature that uses AI to make your provided titles fit other formats. &quot;Google can automatically add short titles to help improve your performance on visual surfaces like YouTube and Discover, where longer titles often get cut off,&quot; Google wrote. Yash Mandlesha posted…</p><p>Source: <a href="https://www.seroundtable.com/google-merchant-center-auto-short-titles-feature-42771.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Meta Ads] Tell Your Story With New Muse Image and Video Features</title>
-      <link>https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/</link>
-      <guid isPermaLink="false">1347dd0f53a7a1ac</guid>
-      <pubDate>Wed, 16 Dec 2026 10:00:38 GMT</pubDate>
-      <category>New feature</category>
-      <description><![CDATA[<p><strong>Meta Ads</strong> · New feature · Impact: Medium</p><p>Today, we’re introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2, our most capable models for creating and editing video and images. You set the creative direction and Muse works as a creative partner, using advanced tools to help you create and edit. Describe what you want to create,…</p><p>Source: <a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/">Meta Newsroom</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google puts checkout inside US YouTube ads, on phones and TVs</title>
-      <link>https://ppc.land/google-puts-checkout-inside-us-youtube-ads-on-phones-and-tvs/</link>
-      <guid isPermaLink="false">37fa27106d9416d1</guid>
-      <pubDate>Tue, 15 Dec 2026 21:54:13 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Demand Gen and Performance Max ads can now sell from Merchant Center feeds, and Shopify adds Canada and Australia. Who sees the sale, and what does it cost? Google has started rolling out checkout inside YouTube ads across the United States, so that a viewer who sees a product in an ad on a phone or a living-room…</p><p>Source: <a href="https://ppc.land/google-puts-checkout-inside-us-youtube-ads-on-phones-and-tvs/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads Rolls Out Four AI Max Updates This Week</title>
-      <link>https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html</link>
-      <guid isPermaLink="false">e6b60d6c5c6dceaa</guid>
-      <pubDate>Tue, 15 Dec 2026 17:35:00 GMT</pubDate>
-      <category>New feature</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · New feature · Impact: Low</p><p>Ginny Marvin, the Google Ads Liaison, announced four new AI Max features aimed to &quot;make managing AI Max campaigns easier.&quot; These are rolling out this week and Ginny Marvin posted these updates across X and LinkedIn and wrote: Use new filters to quickly find campaigns using AI Max or text customization. No more naming…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Updates Connect Merchant Center Documentation</title>
-      <link>https://www.seroundtable.com/google-updates-connect-merchant-center-42758.html</link>
-      <guid isPermaLink="false">775d47a1180110be</guid>
-      <pubDate>Tue, 15 Dec 2026 12:41:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google made some really large updates to the Connect Merchant Center to a third-party app help documentation . Previously, it was called Link Merchant Center and third-party application , and it changed from a relatively simple guide to linking third-party applications to a more comprehensive guide covering connecting,…</p><p>Source: <a href="https://www.seroundtable.com/google-updates-connect-merchant-center-42758.html">Search Engine Roundtable</a></p>]]></description>
     </item>
   </channel>
 </rss>

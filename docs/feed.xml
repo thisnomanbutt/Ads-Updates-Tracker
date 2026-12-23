@@ -5,7 +5,31 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:50:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:57:38 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google&amp;#x27;s easiest ad campaign now comes with a forwarding address</title>
+      <link>https://ppc.land/googles-easiest-ad-campaign-now-comes-with-a-forwarding-address/</link>
+      <guid isPermaLink="false">04455c46918e0869</guid>
+      <pubDate>Wed, 23 Dec 2026 21:06:25 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Help pages for Smart campaigns now point new advertisers to Performance Max. Old campaigns still run, setup steps remain online, and no final date is given. Google has rewritten the note at the top of its Smart campaigns help page , telling readers that the simplified format built for small businesses has been…</p><p>Source: <a href="https://ppc.land/googles-easiest-ad-campaign-now-comes-with-a-forwarding-address/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] California sues DraftKings over games Google won&amp;#x27;t advertise there</title>
+      <link>https://ppc.land/california-sues-draftkings-over-games-google-wont-advertise-there/</link>
+      <guid isPermaLink="false">401d04a72445fcd0</guid>
+      <pubDate>Wed, 23 Dec 2026 20:55:57 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>State lawyers want $2,500 for every violation, and millions of Californians have played. DraftKings says it will keep running its contests. What happens next? California Attorney General Rob Bonta on December 21, 2026 sued DraftKings , asking a state court to shut down the company's daily fantasy sports contests in…</p><p>Source: <a href="https://ppc.land/california-sues-draftkings-over-games-google-wont-advertise-there/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google&amp;#x27;s AI answers earn fewer ad clicks. Now it wants credit for a glance</title>
+      <link>https://ppc.land/googles-ai-answers-earn-fewer-ad-clicks-now-it-wants-credit-for-a-glance/</link>
+      <guid isPermaLink="false">9bef1eb398b4530b</guid>
+      <pubDate>Wed, 23 Dec 2026 20:23:04 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Intentional Discovery would let Gemini explain why a sponsored product fits. Advertisers still cannot buy AI placements directly or see how those ads perform. Google is testing new ad formats inside its AI-generated search answers because people click less on the ads that appear there, The Wall Street Journal reported…</p><p>Source: <a href="https://ppc.land/googles-ai-answers-earn-fewer-ad-clicks-now-it-wants-credit-for-a-glance/">PPC Land</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google Ads Is Not Blocking AI Agents Yet</title>
       <link>https://www.seroundtable.com/google-ads-ai-agents-block-42835.html</link>
@@ -381,30 +405,6 @@
       <pubDate>Wed, 16 Dec 2026 19:18:42 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>Ads promising to recover stolen money reached 135,500 accounts via 172 Facebook pages. Can a Vilnius court make Meta stop the copies, not just one ad at a time? Lithuania's Consumer Alliance has taken Meta to court over Facebook advertisements that pose as Interpol and Europol and tell people who have already lost…</p><p>Source: <a href="https://ppc.land/lithuanian-consumer-group-sues-meta-over-1-768-fake-interpol-and-europol-ads/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Meta Ads] Developers can now troubleshoot Marketing API integrations with Meta Social Technologies MCP</title>
-      <link>https://developers.facebook.com/blog/post/2026/12/16/troubleshoot-marketing-api-social-technologies-mcp/</link>
-      <guid isPermaLink="false">a03c5903814c0f82</guid>
-      <pubDate>Wed, 16 Dec 2026 16:44:19 GMT</pubDate>
-      <category>API or developer</category>
-      <description><![CDATA[<p><strong>Meta Ads</strong> · API or developer · Impact: Medium</p><p>Starting today, we’re connecting the benefits of the Marketing API to Social Technologies MCP . This newly released integration lets you ask your AI coding agent to troubleshoot Marketing API specific rate limiting and monitor API usage against quota. When Marketing API requests start failing or slow down, Meta Social…</p><p>Source: <a href="https://developers.facebook.com/blog/post/2026/12/16/troubleshoot-marketing-api-social-technologies-mcp/">Meta for Developers Blog</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Drive more ROI in 2027 with December’s Google Marketing Platform Drop</title>
-      <link>https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/</link>
-      <guid isPermaLink="false">158fcaa7e2494e56</guid>
-      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Medium</p><p>In 2026, we released new Google Marketing Platform features and updates to help advertisers simplify workflows, expand their reach, and drive more ROI. Marketers can maximize the value of next year’s campaigns with some of 2026’s most impactful launches:</p><p>Source: <a href="https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/">Google Marketing Platform Blog</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads Can Use Callouts, Site Names Or URLs As RSA Headlines</title>
-      <link>https://www.seroundtable.com/google-ads-callouts-site-names-urls-42775.html</link>
-      <guid isPermaLink="false">46ce2d342c80323c</guid>
-      <pubDate>Wed, 16 Dec 2026 12:41:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google has updated its responsive search ads help documentation to note that up to one callout, site name, or domain URL can now serve as a headline. Google AI may even move that asset from the headline position to the beginning of your description if it predicts better performance. The addition is found under the…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-callouts-site-names-urls-42775.html">Search Engine Roundtable</a></p>]]></description>
     </item>
   </channel>
 </rss>

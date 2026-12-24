@@ -5,7 +5,31 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:57:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:54:27 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google Ads Web Advertiser Console Now Supports Dark Mode</title>
+      <link>https://www.seroundtable.com/google-ads-dark-mode-42845.html</link>
+      <guid isPermaLink="false">8d6ee1e49f57dfdd</guid>
+      <pubDate>Thu, 24 Dec 2026 12:41:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google Ads has rolled out dark mode support within the Google Ads web interface. It has supported dark mode in the Google Ads mobile app since 2020 . But now the Google Ads web advertiser console supports it as well; it only took 6 years. This was spotted by first by Marcin Wsół on LinkedIn and then Hana Kobzová wrote…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-dark-mode-42845.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads In AI Overviews With More Detailed Ad Descriptions</title>
+      <link>https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html</link>
+      <guid isPermaLink="false">0217eaa9f9d112ff</guid>
+      <pubDate>Thu, 24 Dec 2026 12:31:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google Ads is testing adding more detailed ad descriptions and summaries above the ads within the AI Overviews. Google is writing an introductory line and then listing bullet-point summaries for the ads it shows directly below—it seems redundant, but maybe this is part of the test for the &quot;Intentional Discovery&quot; ads we…</p><p>Source: <a href="https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Merchant Center Image Size Update &amp; Automatic Image Update Guide</title>
+      <link>https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html</link>
+      <guid isPermaLink="false">40cb327c5e6a8988</guid>
+      <pubDate>Thu, 24 Dec 2026 12:11:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google's Victoria Kroll posted more details and a much larger FAQ on the Google Merchant Center automatic image improvements for low-resolution product images. She posted this in the Google Merchant Center help forums and wrote: Key Requirement (Effective January 31, 2027) All product images submitted in image_link and…</p><p>Source: <a href="https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google&amp;#x27;s easiest ad campaign now comes with a forwarding address</title>
       <link>https://ppc.land/googles-easiest-ad-campaign-now-comes-with-a-forwarding-address/</link>
@@ -381,30 +405,6 @@
       <pubDate>Wed, 16 Dec 2026 20:00:09 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Premium members also get a TV queue, on-the-go mode on iPhone and Ask Music wherever YouTube Music runs. What do six paid-only perks mean for ad-funded viewing? On December 15, 2026, YouTube started rolling out six features and feature expansions for its paying subscribers, ranging from home screen icons that only they…</p><p>Source: <a href="https://ppc.land/youtubes-ad-free-tier-now-comes-with-its-own-app-icons/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Balance lead volume and lead quality in your Google Ads campaigns.</title>
-      <link>https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/</link>
-      <guid isPermaLink="false">abba933fb9f8e987</guid>
-      <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Medium</p><p>Balancing lead volume and quality is a core tension every lead gen marketer knows well. Capturing high-intent prospects shouldn’t mean sacrificing control over lead quality. In the final Ads Decoded episode of 2026, Ads Product Liaison Ginny Marvin sits down with Derrick Isoka, Group Product Manager for Google Ads, to…</p><p>Source: <a href="https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/">Google Ads &amp; Commerce Blog</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Meta Ads] Michigan sues Meta, citing 15 billion scam ads a day</title>
-      <link>https://ppc.land/michigan-sues-meta-citing-15-billion-scam-ads-a-day/</link>
-      <guid isPermaLink="false">4c58dcebfb639594</guid>
-      <pubDate>Wed, 16 Dec 2026 19:44:54 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>Scam ads aimed at older users reached Michigan 10.7 million times, nearly 8 million among people 65 and over. Can state consumer law reach how Meta sells ads? Michigan Attorney General Dana Nessel sued Meta Platforms, Inc. and Instagram, LLC on Monday, December 14, 2026, accusing the companies of knowingly profiting…</p><p>Source: <a href="https://ppc.land/michigan-sues-meta-citing-15-billion-scam-ads-a-day/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Meta Ads] Lithuanian consumer group sues Meta over 1,768 fake Interpol and Europol ads</title>
-      <link>https://ppc.land/lithuanian-consumer-group-sues-meta-over-1-768-fake-interpol-and-europol-ads/</link>
-      <guid isPermaLink="false">e42e860697d6890b</guid>
-      <pubDate>Wed, 16 Dec 2026 19:18:42 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>Ads promising to recover stolen money reached 135,500 accounts via 172 Facebook pages. Can a Vilnius court make Meta stop the copies, not just one ad at a time? Lithuania's Consumer Alliance has taken Meta to court over Facebook advertisements that pose as Interpol and Europol and tell people who have already lost…</p><p>Source: <a href="https://ppc.land/lithuanian-consumer-group-sues-meta-over-1-768-fake-interpol-and-europol-ads/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

@@ -1,8 +1,31 @@
 {
-  "updatedAt": "2026-12-24T13:54:27.191Z",
+  "updatedAt": "2026-12-24T22:56:29.577Z",
   "model": null,
-  "count": 495,
+  "count": 496,
   "items": [
+    {
+      "id": "40a61e88a3b76937",
+      "title": "It&#x27;s not the sneakers. Google sorts shopping searches by motive",
+      "link": "https://ppc.land/its-not-the-sneakers-google-sorts-shopping-searches-by-motive/",
+      "published": "2026-12-24T20:01:26.000Z",
+      "fetchedAt": "2026-12-24T22:56:29.577Z",
+      "sourceId": "ppc-land",
+      "sourceName": "PPC Land",
+      "sourceType": "press",
+      "platform": "Google Ads",
+      "category": "Feature update",
+      "impact": "Low",
+      "headline": "It&#x27;s not the sneakers. Google sorts shopping searches by motive",
+      "summary": "Merchant Center&#x27;s AI insights use topics written by a language model, with rare words dropped to guard privacy. How strict is that filter? Google does not say. Merchant Center's AI insights use topics written by a language model, with rare words dropped to guard privacy. How strict is that filter? Google does not…",
+      "excerpt": "Merchant Center&#x27;s AI insights use topics written by a language model, with rare words dropped to guard privacy. How strict is that filter? Google does not say. Merchant Center's AI insights use topics written by a language model, with rare words dropped to guard privacy. How strict is that filter? Google does not say. Google on December 22, 2026 described the system that decides which shopping topics retailers see in Merchant Center, according to a Google Research post by research scientist Alexander Knop and Google Shopping engineer Aymane Lotfi. The method has a language model write the topic list itself, and it is told to name the reason for a purchase rather than the product. It runs behind the \"AI insights\" feature \"across hundreds of retail categories and millions of commercial queries,\" according to the post. Google groups shoppers' searches into themes such as \"Dressing for a Wedding\" and uses them in reports for retailers, and it has now explained how those themes are made. That matters to anyone who relies on those reports, because the themes come from an AI model following Google's instructions, not from a list of what people typed. The reports can capture long,…",
+      "whatChanged": "",
+      "whyItMatters": "",
+      "action": "",
+      "products": [],
+      "effectiveDate": "",
+      "followUp": false,
+      "aiSummary": false
+    },
     {
       "id": "8d6ee1e49f57dfdd",
       "title": "Google Ads Web Advertiser Console Now Supports Dark Mode",

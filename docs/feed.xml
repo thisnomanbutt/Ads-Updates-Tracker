@@ -5,7 +5,23 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 22:56:30 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:05:14 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] YouTube ads aimed at Paris can now reach people who only dream of it</title>
+      <link>https://ppc.land/youtube-ads-aimed-at-paris-can-now-reach-people-who-only-dream-of-it/</link>
+      <guid isPermaLink="false">18f900debc58cef0</guid>
+      <pubDate>Sat, 26 Dec 2026 12:06:05 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Two YouTube campaign types gain a location setting that counts curiosity, not just presence. Google calls it optional, and has yet to say what it does to reach. Google has added two YouTube campaign types to the list of those that can target people by their interest in a place, not only by their presence in it.…</p><p>Source: <a href="https://ppc.land/youtube-ads-aimed-at-paris-can-now-reach-people-who-only-dream-of-it/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Can keyword-level ad text be tested? Google&amp;#x27;s answer depends on the language</title>
+      <link>https://ppc.land/can-keyword-level-ad-text-be-tested-googles-answer-depends-on-the-language/</link>
+      <guid isPermaLink="false">a11a5fdb3b32de78</guid>
+      <pubDate>Sat, 26 Dec 2026 12:03:52 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>In 24 of 45 language editions, Google still tells advertisers that keyword-level customizers can&amp;#x27;t go in custom experiments. Which version of the page is right? Google has removed keyword-level ad customizers from the list of features that custom experiments do not support in Google Ads, according to the US…</p><p>Source: <a href="https://ppc.land/can-keyword-level-ad-text-be-tested-googles-answer-depends-on-the-language/">PPC Land</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] It&amp;#x27;s not the sneakers. Google sorts shopping searches by motive</title>
       <link>https://ppc.land/its-not-the-sneakers-google-sorts-shopping-searches-by-motive/</link>
@@ -389,22 +405,6 @@
       <pubDate>Thu, 17 Dec 2026 07:36:50 GMT</pubDate>
       <category>API or developer</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · API or developer · Impact: Low</p><p>Apps staying on the Legacy SDK must exclude Next-Gen in Gradle to take new adapters. Unity 11.7.0 and Flutter 9.3.0 do it for them; support ends June 30, 2027. Android apps that sell ad space through Google's mediation tools face a build change next year if they want new adapter versions without first moving to…</p><p>Source: <a href="https://ppc.land/googles-mediation-adapters-drop-its-old-android-ad-sdk-in-early-2027/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Both] AppLovin bids $1.5bn for Criteo as Google walls off search results past 30</title>
-      <link>https://ppc.land/applovin-bids-1-5bn-for-criteo-as-google-walls-off-search-results-past-30/</link>
-      <guid isPermaLink="false">20b1d8fb9a179f73</guid>
-      <pubDate>Thu, 17 Dec 2026 06:37:52 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Both</strong> · Feature update · Impact: Low</p><p>AppLovin made a $1.5bn cash offer for Criteo, Google put search results past page three behind a login and Michigan sued Meta over 15 billion scam ads a day. PPC Land is now also on WhatsApp, with a new PPC Land channel carrying its stories. WhatsApp channels are muted by default, so open the PPC Land channel and tap…</p><p>Source: <a href="https://ppc.land/applovin-bids-1-5bn-for-criteo-as-google-walls-off-search-results-past-30/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google warns Merchant Center edits to WooCommerce products may be overwritten</title>
-      <link>https://ppc.land/google-warns-merchant-center-edits-to-woocommerce-products-may-be-overwritten/</link>
-      <guid isPermaLink="false">39040af366ea345e</guid>
-      <pubDate>Wed, 16 Dec 2026 20:05:46 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>WooCommerce changes usually take 24-48 hours to reach Merchant Center, the rewritten page says. Some UCP links can only be removed on the provider&amp;#x27;s platform. Google has rewritten the help page that tells online sellers how to connect their product accounts to outside commerce platforms, and the new text draws a…</p><p>Source: <a href="https://ppc.land/google-warns-merchant-center-edits-to-woocommerce-products-may-be-overwritten/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

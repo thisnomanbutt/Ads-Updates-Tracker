@@ -5,7 +5,39 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:50:49 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:18:51 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Gemini can pause a Google Ads campaign. Work accounts need not apply</title>
+      <link>https://ppc.land/gemini-can-pause-a-google-ads-campaign-work-accounts-need-not-apply/</link>
+      <guid isPermaLink="false">4f1071eb14bafbd8</guid>
+      <pubDate>Sun, 27 Dec 2026 09:56:19 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Daily budgets can be changed from a chat too, once confirmed. Google&amp;#x27;s two help pages disagree on phones, and neither one says which accounts are eligible. Google's Gemini chatbot can pause or resume a Google Ads campaign and change its daily budget, according to a Google Ads help page on what the company calls…</p><p>Source: <a href="https://ppc.land/gemini-can-pause-a-google-ads-campaign-work-accounts-need-not-apply/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google wants $1,000 of ad spend before a headline can open a form</title>
+      <link>https://ppc.land/google-wants-1-000-of-ad-spend-before-a-headline-can-open-a-form/</link>
+      <guid isPermaLink="false">7c10c23c1c39640c</guid>
+      <pubDate>Sun, 27 Dec 2026 09:54:41 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Small accounts can still run basic Google lead forms, but not the version that opens from the headline. One Google page still says $50,000. Which rule applies? Google has added an eligibility section to its help page on creating lead form assets , setting out which advertisers can run forms inside their search ads and…</p><p>Source: <a href="https://ppc.land/google-wants-1-000-of-ad-spend-before-a-headline-can-open-a-form/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google opened four Argentine provinces to casino ads. Then it shut them all</title>
+      <link>https://ppc.land/google-opened-four-argentine-provinces-to-casino-ads-then-it-shut-them-all/</link>
+      <guid isPermaLink="false">20ccfd0ba53e90c9</guid>
+      <pubDate>Sun, 27 Dec 2026 09:40:20 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Every online gambling certificate for the country is being revoked, licensed operators included. Affiliate sites go too. One Google list still names Argentina. Google on December 23, 2026 closed its ad platform to online gambling in Argentina. According to the notice in its Advertising Policies Help Center , promoting…</p><p>Source: <a href="https://ppc.land/google-opened-four-argentine-provinces-to-casino-ads-then-it-shut-them-all/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google&amp;#x27;s AI ad labels reach Pennsylvania and Türkiye. Nobody can hear them</title>
+      <link>https://ppc.land/googles-ai-ad-labels-reach-pennsylvania-and-turkiye-nobody-can-hear-them/</link>
+      <guid isPermaLink="false">ebf774a78e1bb5ba</guid>
+      <pubDate>Sun, 27 Dec 2026 09:37:41 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Campaigns aimed at eight places now carry an on-ad AI notice, up from six. Audio is the snag: a labeled ad may skip smart speakers. What do the new laws ask? Google has added Türkiye and the US state of Pennsylvania to the list of places where ads made or edited with artificial intelligence carry a visible label,…</p><p>Source: <a href="https://ppc.land/googles-ai-ad-labels-reach-pennsylvania-and-turkiye-nobody-can-hear-them/">PPC Land</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] YouTube ads aimed at Paris can now reach people who only dream of it</title>
       <link>https://ppc.land/youtube-ads-aimed-at-paris-can-now-reach-people-who-only-dream-of-it/</link>
@@ -373,38 +405,6 @@
       <pubDate>Thu, 17 Dec 2026 23:08:38 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>Median CPMs rose 36% and conversion rates 49% for purchase-optimized advertisers. A Pixel change landed in between, so how much of the saving was real demand? Meta on December 16, 2026 published its own read-out of the five-day Thanksgiving-to-Cyber Monday stretch, reporting that the median advertiser's cost per…</p><p>Source: <a href="https://ppc.land/meta-says-cyber-5-purchases-cost-advertisers-13-less-than-in-october/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ad Manager drops blackout days from campaign progress scores</title>
-      <link>https://ppc.land/google-ad-manager-drops-blackout-days-from-campaign-progress-scores/</link>
-      <guid isPermaLink="false">a9a66ec594479e29</guid>
-      <pubDate>Thu, 17 Dec 2026 23:04:30 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Frontloaded line items are now judged against a frontloaded schedule, not a flat line, and codeless ad units become Auto ads. Which campaigns now look behind? Google has changed the arithmetic behind the single figure that publishers' ad operations teams use to decide whether a campaign sold through Google Ad Manager…</p><p>Source: <a href="https://ppc.land/google-ad-manager-drops-blackout-days-from-campaign-progress-scores/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Merchant Center Shipping Advanced Cost Table Increased</title>
-      <link>https://www.seroundtable.com/google-merchant-center-shipping-advanced-cost-table-increases-42699.html</link>
-      <guid isPermaLink="false">4ff1a5cd00bb1ef1</guid>
-      <pubDate>Thu, 17 Dec 2026 12:31:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google Merchant Center increased its advanced cost table from 25 rows and 10 columns to 50 rows and 50 columns. You can use an &quot;Advanced cost table&quot; to calculate shipping costs based on multiple factors, such as price, weight, destination, and number of items, Google explains. This was documented in this help document…</p><p>Source: <a href="https://www.seroundtable.com/google-merchant-center-shipping-advanced-cost-table-increases-42699.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google puts ads inside its AI search answers in Brazil and Mexico</title>
-      <link>https://ppc.land/google-puts-ads-inside-its-ai-search-answers-in-brazil-and-mexico/</link>
-      <guid isPermaLink="false">141eba6beceb074c</guid>
-      <pubDate>Thu, 17 Dec 2026 07:49:15 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Brazil&amp;#x27;s rollout began with a small share of users on November 26. Google&amp;#x27;s help page still lists English only - will Portuguese and Spanish queries carry ads? On December 16, 2026, Google extended advertising inside the AI-generated answers of its search engine to users in Brazil and Mexico, according to a…</p><p>Source: <a href="https://ppc.land/google-puts-ads-inside-its-ai-search-answers-in-brazil-and-mexico/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google&amp;#x27;s mediation adapters drop its old Android ad SDK in early 2027</title>
-      <link>https://ppc.land/googles-mediation-adapters-drop-its-old-android-ad-sdk-in-early-2027/</link>
-      <guid isPermaLink="false">0fa99d1fd8c0773b</guid>
-      <pubDate>Thu, 17 Dec 2026 07:36:50 GMT</pubDate>
-      <category>API or developer</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · API or developer · Impact: Low</p><p>Apps staying on the Legacy SDK must exclude Next-Gen in Gradle to take new adapters. Unity 11.7.0 and Flutter 9.3.0 do it for them; support ends June 30, 2027. Android apps that sell ad space through Google's mediation tools face a build change next year if they want new adapter versions without first moving to…</p><p>Source: <a href="https://ppc.land/googles-mediation-adapters-drop-its-old-android-ad-sdk-in-early-2027/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,31 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:36:22 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:29:05 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] 6 ways to stick to your 2027 resolutions with Search</title>
+      <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
+      <guid isPermaLink="false">1710eb37c656ce8d</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Medium</p><p>Resolutions are easy to make, but hard to keep. Here are six ways Search can help you save money, exercise more, and stick to your 2027 goals. Your browser does not support the audio element. We're sharing six ways Google Search and AI Mode can help you stick to your 2027 resolutions. By connecting your favorite Google…</p><p>Source: <a href="https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/">Google Ads &amp; Commerce Blog</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Meta Ads] Call Transcriptions for Call Ads</title>
+      <link>https://www.jonloomer.com/qvt/call-transcriptions-call-ads/</link>
+      <guid isPermaLink="false">6d6b22a17c99e8a6</guid>
+      <pubDate>Mon, 28 Dec 2026 14:30:31 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>This is an important update if you run call ads… In Advertising Settings , I’m seeing a new section in one ad account for “Call Settings.” It allows you to “manage how Meta transcribes calls from your call ads.” Let’s take a closer look… What’s In Call Settings? When you click Call Settings, you’re taken to a Call…</p><p>Source: <a href="https://www.jonloomer.com/qvt/call-transcriptions-call-ads/">Jon Loomer Digital</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads Goat Slips Unicode Into Ad Headline</title>
+      <link>https://www.seroundtable.com/google-ads-unicode-42857.html</link>
+      <guid isPermaLink="false">49197287be1aa337</guid>
+      <pubDate>Mon, 28 Dec 2026 12:31:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google has disallowed unicode, emojis and other special characters from being displayed and used in the headlines and titles of Google Ads. But one PPC goat was able to slide a goat unicode into his ad headline, where it says his firm is The Goats 𓃵 Of Legal PPC. This was spotted by Moshe Herzig who posted about this…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-unicode-42857.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Microsoft Merchant Center</title>
       <link>https://ppc.land/microsoft-merchant-center/</link>
@@ -381,30 +405,6 @@
       <pubDate>Fri, 18 Dec 2026 12:41:00 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google has made a lot of textual changes to the About location groups and GBP link filtering help document , which was previously named about location groups and filtering. The document was last updated in September 2025; it was updated again this week when Google pushed updates to the help document. There are a lot of…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-updates-location-groups-gbp-link-filtering-42700.html">Search Engine Roundtable</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ad Manager gives codeless ad units AdSense&amp;#x27;s name: Auto ads</title>
-      <link>https://ppc.land/google-ad-manager-gives-codeless-ad-units-adsenses-name-auto-ads/</link>
-      <guid isPermaLink="false">fa81e9cd8f124f72</guid>
-      <pubDate>Thu, 17 Dec 2026 23:31:19 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Publishers&amp;#x27; interstitial, anchor and desktop side rail ads now sit on one Inventory page, geography capped at region. What carried over from the old toggle? Google has renamed the codeless ad units in Google Ad Manager as Auto ads and moved their settings out of individual ad units onto a page of their own. The…</p><p>Source: <a href="https://ppc.land/google-ad-manager-gives-codeless-ad-units-adsenses-name-auto-ads/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] After four years of requests, Google lets code set Ad Manager price floors</title>
-      <link>https://ppc.land/after-four-years-of-requests-google-lets-code-set-ad-manager-price-floors/</link>
-      <guid isPermaLink="false">177e4b1677cfe13f</guid>
-      <pubDate>Thu, 17 Dec 2026 23:29:44 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Seven methods let publishers&amp;#x27; software create rules, switch them on or off in bulk and price single bidders, but none deletes. Who gains from floors in code? Publishers that sell advertising through Google Ad Manager can now create, read and change their pricing rules through software instead of the Ad Manager…</p><p>Source: <a href="https://ppc.land/after-four-years-of-requests-google-lets-code-set-ad-manager-price-floors/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ad Manager scores lookalike ads to help publishers block them</title>
-      <link>https://ppc.land/google-ad-manager-scores-lookalike-ads-to-help-publishers-block-them/</link>
-      <guid isPermaLink="false">26b3599b91126a95</guid>
-      <pubDate>Thu, 17 Dec 2026 23:27:46 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Publishers uploading an ad image to the Ad Review Center now see a &quot;Most visually similar&quot; score order the results. How much better is it? Google has not said. Google has changed the way publishers hunt down lookalike ads in Google Ad Manager. According to the Ad Manager release notes dated December 14, 2026 ,…</p><p>Source: <a href="https://ppc.land/google-ad-manager-scores-lookalike-ads-to-help-publishers-block-them/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,15 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 22:17:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:36:22 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Microsoft Merchant Center</title>
+      <link>https://ppc.land/microsoft-merchant-center/</link>
+      <guid isPermaLink="false">c2c79ba6c6ec4f00</guid>
+      <pubDate>Sun, 27 Dec 2026 22:26:09 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Microsoft Merchant Center is the free console where shops upload product data for Bing and Copilot. How a catalog is built, checked, shown and why items vanish. Microsoft Merchant Center is the free online console where shops submit information about their products, so that those products can appear in Microsoft's…</p><p>Source: <a href="https://ppc.land/microsoft-merchant-center/">PPC Land</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Scrambled IP addresses now set off an alarm in Google Ads</title>
       <link>https://ppc.land/scrambled-ip-addresses-now-set-off-an-alarm-in-google-ads/</link>
@@ -397,14 +405,6 @@
       <pubDate>Thu, 17 Dec 2026 23:27:46 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Publishers uploading an ad image to the Ad Review Center now see a &quot;Most visually similar&quot; score order the results. How much better is it? Google has not said. Google has changed the way publishers hunt down lookalike ads in Google Ad Manager. According to the Ad Manager release notes dated December 14, 2026 ,…</p><p>Source: <a href="https://ppc.land/google-ad-manager-scores-lookalike-ads-to-help-publishers-block-them/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ad Manager&amp;#x27;s Audience menu returns to Inventory after a 60-day overlap</title>
-      <link>https://ppc.land/google-ad-managers-audience-menu-returns-to-inventory-after-a-60-day-overlap/</link>
-      <guid isPermaLink="false">0993acae5a039d4c</guid>
-      <pubDate>Thu, 17 Dec 2026 23:26:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Publishers building Ad Manager 360 segments will find them under Inventory, then Audience. Google sets no start date, and its help pages disagree on the path. Google Ad Manager is moving the Audience section of its side navigation out of the Signals tab and into the Inventory tab, according to an entry in the &quot;Coming…</p><p>Source: <a href="https://ppc.land/google-ad-managers-audience-menu-returns-to-inventory-after-a-60-day-overlap/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

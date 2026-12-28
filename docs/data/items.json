@@ -1,8 +1,31 @@
 {
-  "updatedAt": "2026-12-27T22:17:05.311Z",
+  "updatedAt": "2026-12-28T06:36:21.993Z",
   "model": null,
-  "count": 504,
+  "count": 505,
   "items": [
+    {
+      "id": "c2c79ba6c6ec4f00",
+      "title": "Microsoft Merchant Center",
+      "link": "https://ppc.land/microsoft-merchant-center/",
+      "published": "2026-12-27T22:26:09.000Z",
+      "fetchedAt": "2026-12-28T06:36:21.993Z",
+      "sourceId": "ppc-land",
+      "sourceName": "PPC Land",
+      "sourceType": "press",
+      "platform": "Google Ads",
+      "category": "Feature update",
+      "impact": "Low",
+      "headline": "Microsoft Merchant Center",
+      "summary": "Microsoft Merchant Center is the free console where shops upload product data for Bing and Copilot. How a catalog is built, checked, shown and why items vanish. Microsoft Merchant Center is the free online console where shops submit information about their products, so that those products can appear in Microsoft's…",
+      "excerpt": "Microsoft Merchant Center is the free console where shops upload product data for Bing and Copilot. How a catalog is built, checked, shown and why items vanish. Microsoft Merchant Center is the free online console where shops submit information about their products, so that those products can appear in Microsoft's advertising and search services. A retailer uploads a list of items with titles, prices, pictures and stock levels. Microsoft checks it and stores it. Shopping ads on Bing, unpaid listings on its Shopping tab and product suggestions in the Copilot assistant all draw on the same list. It exists because an advertisement for a product cannot be written by hand when a shop sells thousands of them and prices change daily. The catalog does the writing. A Shopping campaign has no keywords or headlines to choose; it has a feed. It is run as part of Microsoft Advertising and is the counterpart of Google Merchant Center , with which it shares a name, a structure and most of its vocabulary. The two are run separately. A shop approved by one still has to be approved by the other. The store. A merchant first proves that it owns its website, by verifying and claiming the address…",
+      "whatChanged": "",
+      "whyItMatters": "",
+      "action": "",
+      "products": [],
+      "effectiveDate": "",
+      "followUp": false,
+      "aiSummary": false
+    },
     {
       "id": "a18bddf324479278",
       "title": "Scrambled IP addresses now set off an alarm in Google Ads",

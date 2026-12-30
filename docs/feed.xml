@@ -5,7 +5,31 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:30:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:33:01 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google Ads AI-Qualified Call Leads In The Wild</title>
+      <link>https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html</link>
+      <guid isPermaLink="false">1101e724dc13d871</guid>
+      <pubDate>Wed, 30 Dec 2026 12:51:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>In April , we covered a new Google Ads help document named About AI-qualified call leads . But I don't think we've actually seen them in the Google Ads console, until now. Natasha Kaurra posted a screenshot of &quot;AI-qualified call leads&quot; in the Google Ads interface. Google says &quot;AI-qualified call leads use Google AI to…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] PSA: Gemini Was Able To Connect To Google Ads For Months</title>
+      <link>https://www.seroundtable.com/gemini-connect-to-google-ads-42864.html</link>
+      <guid isPermaLink="false">e55029a3d6410c15</guid>
+      <pubDate>Wed, 30 Dec 2026 12:41:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>You have been able to connect Gemini to Google Ads since at least October 2026, it is one of the many Gemini apps you can connect to Gemini for more personalized information. Google has had a help document on this in the Gemini help area for months but recently added a similar help document to the Google Ads help area.…</p><p>Source: <a href="https://www.seroundtable.com/gemini-connect-to-google-ads-42864.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads Gains Automated Bidding At Ad Group Level</title>
+      <link>https://www.seroundtable.com/google-ads-automated-bidding-ad-group-level-42874.html</link>
+      <guid isPermaLink="false">c796c6a2f5c16f7a</guid>
+      <pubDate>Wed, 30 Dec 2026 12:12:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google Ads now allows for automated bidding options at the ad group level. The option says &quot;Automated&quot; and &quot;Let Google optimize your bid based on real-time auction dynamics.&quot; This was spotted by Arpan Banerjee who wrote on LinkedIn , &quot;Google is now rolling out the option to choose Automated Bidding at the Ad Group…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-automated-bidding-ad-group-level-42874.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google lists 60 big moments of 2026. Not one headline mentions ads</title>
       <link>https://ppc.land/google-lists-60-big-moments-of-2026-not-one-headline-mentions-ads/</link>
@@ -381,30 +405,6 @@
       <pubDate>Sun, 20 Dec 2026 21:22:28 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Meridian 2.2 cut peak GPU memory 46% and added a guard against negative baselines. Google&amp;#x27;s recap came a day before 2.3.0, with figures its changelog lacks. Google on December 17, 2026 published a recap of Meridian versions 2.0 to 2.2 on its Advertising and Measurement Developer Blog, covering three months of…</p><p>Source: <a href="https://ppc.land/googles-ad-budget-model-left-part-of-the-budget-unspent-until-november/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google Shopping portfolios inherit lower ROAS targets from January 18</title>
-      <link>https://ppc.land/google-shopping-portfolios-inherit-lower-roas-targets-from-january-18/</link>
-      <guid isPermaLink="false">ee1a89d0e6dadff2</guid>
-      <pubDate>Sat, 19 Dec 2026 10:02:48 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Retailers using Exploration on a shared bid strategy will see Shopping accept returns 5% to 30% below target. Opting out also hits Search. Which do they keep? Some Shopping campaigns in Google Ads will start bidding against lower return targets on January 18, 2027, according to an email Google sent to affected…</p><p>Source: <a href="https://ppc.land/google-shopping-portfolios-inherit-lower-roas-targets-from-january-18/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Gemini helped make 1.5bn Google ad assets in Q3, up more than sevenfold</title>
-      <link>https://ppc.land/gemini-helped-make-1-5bn-google-ad-assets-in-q3-up-more-than-sevenfold/</link>
-      <guid isPermaLink="false">3d7ab88b59ae5649</guid>
-      <pubDate>Sat, 19 Dec 2026 09:44:12 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Google&amp;#x27;s December tips let advertisers use 1 to 3 product photos in Asset Studio; its help page said one or two. Most of Creative Drop #3 is older. What is new? Google has published the third edition of Creative Drops, its monthly tips series for Google Ads advertisers, with a page dated December 2026 that sets…</p><p>Source: <a href="https://ppc.land/gemini-helped-make-1-5bn-google-ad-assets-in-q3-up-more-than-sevenfold/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google&amp;#x27;s ad budget model can now tell last year&amp;#x27;s TV from this year&amp;#x27;s</title>
-      <link>https://ppc.land/googles-ad-budget-model-can-now-tell-last-years-tv-from-this-years/</link>
-      <guid isPermaLink="false">c1d109a7bfcf833c</guid>
-      <pubDate>Sat, 19 Dec 2026 09:20:48 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Meridian 2.3.0 lets analysts mark dates where a channel&amp;#x27;s return may shift and plan one budget across per-country models. The two can&amp;#x27;t yet be used together. On December 18, 2026, Google published a developer blog post on Meridian v2.3.0 , the latest release of its open-source ad budget model, three days…</p><p>Source: <a href="https://ppc.land/googles-ad-budget-model-can-now-tell-last-years-tv-from-this-years/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

@@ -1,8 +1,31 @@
 {
-  "updatedAt": "2026-12-30T19:33:00.984Z",
+  "updatedAt": "2026-12-31T06:23:38.201Z",
   "model": null,
-  "count": 518,
+  "count": 519,
   "items": [
+    {
+      "id": "91628401bed7c25f",
+      "title": "Google Ads To Pause Restricted Ads Accounts Without Certification",
+      "link": "https://www.seroundtable.com/google-ads-pause-without-cert-42879.html",
+      "published": "2026-12-30T22:27:00.000Z",
+      "fetchedAt": "2026-12-31T06:23:38.201Z",
+      "sourceId": "seroundtable",
+      "sourceName": "Search Engine Roundtable",
+      "sourceType": "press",
+      "platform": "Google Ads",
+      "category": "Policy or compliance",
+      "impact": "Low",
+      "headline": "Google Ads To Pause Restricted Ads Accounts Without Certification",
+      "summary": "Google is updating its account-pausing policy to include accounts serving ads for restricted content without the required certification. These Google Ads accounts will remain paused until Google receives the required certification. Google wrote , \"Google is updating its About Google Ads account pausing policy to…",
+      "excerpt": "Google is updating its account-pausing policy to include accounts serving ads for restricted content without the required certification. These Google Ads accounts will remain paused until Google receives the required certification. Google wrote , \"Google is updating its About Google Ads account pausing policy to include the pausing accounts serving ads for any restricted content and features policy without the required certification.\" \"Accounts identified as serving ads for restricted content without valid certification will be paused,\" Google added. Google also said, \"these accounts will remain paused until the advertiser applies for and successfully receives the necessary certification for that specific policy.\" Previously, this policy was limited to Online gambling and gambling-promoting content but now includes restricted content and features policies requiring certifications or verifications. Google will begin enforcing the policy update in January 2027, but will gradually roll out full enforcement over the following weeks. Google said to resolve an account pause under this policy, advertisers must apply for and receive the required certification through the specific policy…",
+      "whatChanged": "",
+      "whyItMatters": "",
+      "action": "",
+      "products": [],
+      "effectiveDate": "",
+      "followUp": false,
+      "aiSummary": false
+    },
     {
       "id": "1101e724dc13d871",
       "title": "Google Ads AI-Qualified Call Leads In The Wild",

@@ -5,7 +5,15 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 19:33:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:23:38 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Google Ads To Pause Restricted Ads Accounts Without Certification</title>
+      <link>https://www.seroundtable.com/google-ads-pause-without-cert-42879.html</link>
+      <guid isPermaLink="false">91628401bed7c25f</guid>
+      <pubDate>Wed, 30 Dec 2026 22:27:00 GMT</pubDate>
+      <category>Policy or compliance</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Policy or compliance · Impact: Low</p><p>Google is updating its account-pausing policy to include accounts serving ads for restricted content without the required certification. These Google Ads accounts will remain paused until Google receives the required certification. Google wrote , &quot;Google is updating its About Google Ads account pausing policy to…</p><p>Source: <a href="https://www.seroundtable.com/google-ads-pause-without-cert-42879.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google Ads AI-Qualified Call Leads In The Wild</title>
       <link>https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html</link>
@@ -397,14 +405,6 @@
       <pubDate>Sun, 20 Dec 2026 21:41:00 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Both</strong> · Feature update · Impact: Low</p><p>Justice&amp;#x27;s YouTube bill rose 277% to £929,218 in 2025-26, and the Home Office paid creators £33,469. Has anyone measured the return? Not on the public record. Two UK government departments have disclosed spending of about £7.8 million on Meta and YouTube advertising over three financial years, while a separate run…</p><p>Source: <a href="https://ppc.land/two-uk-ministries-put-7-8m-into-meta-and-youtube-ads-in-three-years/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google&amp;#x27;s ad budget model left part of the budget unspent until November</title>
-      <link>https://ppc.land/googles-ad-budget-model-left-part-of-the-budget-unspent-until-november/</link>
-      <guid isPermaLink="false">efb7423d65e394f3</guid>
-      <pubDate>Sun, 20 Dec 2026 21:22:28 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>Meridian 2.2 cut peak GPU memory 46% and added a guard against negative baselines. Google&amp;#x27;s recap came a day before 2.3.0, with figures its changelog lacks. Google on December 17, 2026 published a recap of Meridian versions 2.0 to 2.2 on its Advertising and Measurement Developer Blog, covering three months of…</p><p>Source: <a href="https://ppc.land/googles-ad-budget-model-left-part-of-the-budget-unspent-until-november/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

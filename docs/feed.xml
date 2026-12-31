@@ -5,7 +5,15 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:23:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:51:35 GMT</lastBuildDate>
+    <item>
+      <title>[Meta Ads] OpenAI Now Prohibits Instagram URLs For ChatGPT Ads</title>
+      <link>https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html</link>
+      <guid isPermaLink="false">72d4c65ca65677d6</guid>
+      <pubDate>Thu, 31 Dec 2026 12:41:00 GMT</pubDate>
+      <category>Feature update</category>
+      <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>OpenAI updated its ChatGPT Ads policies and best practices to say it prohibits Instagram URLs for the destination URL of the ads. It now says, &quot;Advertiser URLs and ad landing pages may not link to Instagram or directly to messaging chats or groups, including through redirects.&quot; OpenAI posted this on its ad policies…</p><p>Source: <a href="https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
     <item>
       <title>[Google Ads] Google Ads To Pause Restricted Ads Accounts Without Certification</title>
       <link>https://www.seroundtable.com/google-ads-pause-without-cert-42879.html</link>
@@ -397,14 +405,6 @@
       <pubDate>Sun, 20 Dec 2026 21:49:43 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>One retailer per line item, fees billed as a share of media cost, and no use in the EEA, UK or Switzerland. What does the new policy change for programmatic buyers? Google posted a notice in the Display &amp; Video 360 Help Center on December 18, 2026 saying that the rules for Commerce Audiences, the shopper lists that…</p><p>Source: <a href="https://ppc.land/google-ties-dv360-retailer-audiences-to-the-retailers-site-from-january-18/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Both] Two UK ministries put £7.8m into Meta and YouTube ads in three years</title>
-      <link>https://ppc.land/two-uk-ministries-put-7-8m-into-meta-and-youtube-ads-in-three-years/</link>
-      <guid isPermaLink="false">c93661c6f90e3084</guid>
-      <pubDate>Sun, 20 Dec 2026 21:41:00 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Both</strong> · Feature update · Impact: Low</p><p>Justice&amp;#x27;s YouTube bill rose 277% to £929,218 in 2025-26, and the Home Office paid creators £33,469. Has anyone measured the return? Not on the public record. Two UK government departments have disclosed spending of about £7.8 million on Meta and YouTube advertising over three financial years, while a separate run…</p><p>Source: <a href="https://ppc.land/two-uk-ministries-put-7-8m-into-meta-and-youtube-ads-in-three-years/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>

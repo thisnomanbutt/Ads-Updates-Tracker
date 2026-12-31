@@ -1,8 +1,31 @@
 {
-  "updatedAt": "2026-12-31T06:23:38.201Z",
+  "updatedAt": "2026-12-31T19:51:34.798Z",
   "model": null,
-  "count": 519,
+  "count": 520,
   "items": [
+    {
+      "id": "72d4c65ca65677d6",
+      "title": "OpenAI Now Prohibits Instagram URLs For ChatGPT Ads",
+      "link": "https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html",
+      "published": "2026-12-31T12:41:00.000Z",
+      "fetchedAt": "2026-12-31T19:51:34.798Z",
+      "sourceId": "seroundtable",
+      "sourceName": "Search Engine Roundtable",
+      "sourceType": "press",
+      "platform": "Meta Ads",
+      "category": "Feature update",
+      "impact": "Low",
+      "headline": "OpenAI Now Prohibits Instagram URLs For ChatGPT Ads",
+      "summary": "OpenAI updated its ChatGPT Ads policies and best practices to say it prohibits Instagram URLs for the destination URL of the ads. It now says, \"Advertiser URLs and ad landing pages may not link to Instagram or directly to messaging chats or groups, including through redirects.\" OpenAI posted this on its ad policies…",
+      "excerpt": "OpenAI updated its ChatGPT Ads policies and best practices to say it prohibits Instagram URLs for the destination URL of the ads. It now says, \"Advertiser URLs and ad landing pages may not link to Instagram or directly to messaging chats or groups, including through redirects.\" OpenAI posted this on its ad policies document , here is a screenshot: And also on its creating ads help documemt, OpenAI wrote, \"Choose a landing page that identifies your business and what you offer. Don’t use an Instagram URL or a link that redirects people to Instagram.\" This was all recently added a few days ago to its documents. The content at the Search Engine Roundtable are the sole opinion of the authors and in no way reflect views of RustyBrick &reg;, Inc Copyright &copy; 1994-2026 RustyBrick &reg; , Inc. Web Development All Rights Reserved. This work by Search Engine Roundtable is licensed under a Creative Commons Attribution 3.0 United States License. Creative Commons License and YouTube videos under YouTube's ToS .",
+      "whatChanged": "",
+      "whyItMatters": "",
+      "action": "",
+      "products": [],
+      "effectiveDate": "",
+      "followUp": false,
+      "aiSummary": false
+    },
     {
       "id": "91628401bed7c25f",
       "title": "Google Ads To Pause Restricted Ads Accounts Without Certification",

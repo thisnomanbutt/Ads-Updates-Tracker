@@ -1,8 +1,31 @@
 {
-  "updatedAt": "2026-12-31T19:51:34.798Z",
+  "updatedAt": "2027-01-01T19:52:47.114Z",
   "model": null,
-  "count": 520,
+  "count": 521,
   "items": [
+    {
+      "id": "25b283b69f4a065b",
+      "title": "Search News Buzz Video Recap: New Year Edition: Tools For SEO, AI Content Removal, LinkedIn Hit, SEO, PPC, Google, ChatGPT & More",
+      "link": "https://www.seroundtable.com/video-01-01-2027-42882.html",
+      "published": "2027-01-01T13:01:00.000Z",
+      "fetchedAt": "2027-01-01T19:52:47.114Z",
+      "sourceId": "seroundtable",
+      "sourceName": "Search Engine Roundtable",
+      "sourceType": "press",
+      "platform": "Google Ads",
+      "category": "Deprecation or removal",
+      "impact": "Low",
+      "headline": "Search News Buzz Video Recap: New Year Edition: Tools For SEO, AI Content Removal, LinkedIn Hit, SEO, PPC, Google, ChatGPT & More",
+      "summary": "In the 2027 New Year's edition of the SEO video recap, I covered how John Mueller of Google spoke about using tools to get ahead of the affiliate-content-problem. He also explained how to properly remove AI content, and on reverting a year old redirect. He also said GitHub can have questionable content on it, and if…",
+      "excerpt": "In the 2027 New Year's edition of the SEO video recap, I covered how John Mueller of Google spoke about using tools to get ahead of the affiliate-content-problem. He also explained how to properly remove AI content, and on reverting a year old redirect. He also said GitHub can have questionable content on it, and if you lost all your image traffic, it might be a quality issue. LinkedIn seemed to get hit by Google’s latest search updates. LeBaonne’s Market still ranks super high for apples. I posted the 2026 Google algorithm infographic. Google added autocomplete to AI Mode and AI Overviews. Google Ads will pause restricted ad accounts without certification. Google Ads gained automated bidding at the group level. Google Shopping Ads CSS Google with participating sites. Google Ads lead form has a big minimum spend requirement. Google Ads “not a government website” label was spotted in the wild. Google Ads may show Unicode again; I mean, if you are a goat in PPC. OpenAI prohibits Instagram destination URLs. John Muieller from Google was working on New Year's again. Google posted the New Year’s eve 2026 Doodle, the fireworks for New Year's and the New Year’s Day 2027 Doodle. I posted…",
+      "whatChanged": "",
+      "whyItMatters": "",
+      "action": "",
+      "products": [],
+      "effectiveDate": "",
+      "followUp": false,
+      "aiSummary": false
+    },
     {
       "id": "72d4c65ca65677d6",
       "title": "OpenAI Now Prohibits Instagram URLs For ChatGPT Ads",

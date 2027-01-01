@@ -5,7 +5,15 @@
     <link>https://github.com</link>
     <description>Plain-English summaries of new features, renames, deprecations and policy changes on Google Ads and Meta Ads.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 19:51:35 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:52:47 GMT</lastBuildDate>
+    <item>
+      <title>[Google Ads] Search News Buzz Video Recap: New Year Edition: Tools For SEO, AI Content Removal, LinkedIn Hit, SEO, PPC, Google, ChatGPT &amp; More</title>
+      <link>https://www.seroundtable.com/video-01-01-2027-42882.html</link>
+      <guid isPermaLink="false">25b283b69f4a065b</guid>
+      <pubDate>Fri, 01 Jan 2027 13:01:00 GMT</pubDate>
+      <category>Deprecation or removal</category>
+      <description><![CDATA[<p><strong>Google Ads</strong> · Deprecation or removal · Impact: Low</p><p>In the 2027 New Year's edition of the SEO video recap, I covered how John Mueller of Google spoke about using tools to get ahead of the affiliate-content-problem. He also explained how to properly remove AI content, and on reverting a year old redirect. He also said GitHub can have questionable content on it, and if…</p><p>Source: <a href="https://www.seroundtable.com/video-01-01-2027-42882.html">Search Engine Roundtable</a></p>]]></description>
+    </item>
     <item>
       <title>[Meta Ads] OpenAI Now Prohibits Instagram URLs For ChatGPT Ads</title>
       <link>https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html</link>
@@ -397,14 +405,6 @@
       <pubDate>Sun, 20 Dec 2026 21:53:30 GMT</pubDate>
       <category>Feature update</category>
       <description><![CDATA[<p><strong>Meta Ads</strong> · Feature update · Impact: Low</p><p>Default-on for new users with other Meta profiles, the Interests connector sits beside a pledge that Muse chats stay out of ad systems. What actually changes? Meta on December 18, 2026 began rolling out Interests, a connector that lets its Muse agent pass a summary of what people discuss with it to Instagram, Facebook…</p><p>Source: <a href="https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/">PPC Land</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Google Ads] Google ties DV360 retailer audiences to the retailer&amp;#x27;s site from January 18</title>
-      <link>https://ppc.land/google-ties-dv360-retailer-audiences-to-the-retailers-site-from-january-18/</link>
-      <guid isPermaLink="false">feba2f728a0b2358</guid>
-      <pubDate>Sun, 20 Dec 2026 21:49:43 GMT</pubDate>
-      <category>Feature update</category>
-      <description><![CDATA[<p><strong>Google Ads</strong> · Feature update · Impact: Low</p><p>One retailer per line item, fees billed as a share of media cost, and no use in the EEA, UK or Switzerland. What does the new policy change for programmatic buyers? Google posted a notice in the Display &amp; Video 360 Help Center on December 18, 2026 saying that the rules for Commerce Audiences, the shopper lists that…</p><p>Source: <a href="https://ppc.land/google-ties-dv360-retailer-audiences-to-the-retailers-site-from-january-18/">PPC Land</a></p>]]></description>
     </item>
   </channel>
 </rss>
